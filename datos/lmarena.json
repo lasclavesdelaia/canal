@@ -525,258 +525,258 @@
    "nombre": "Text-to-Image · Overall",
    "subconjunto": "text_to_image",
    "categoria": "overall",
-   "fecha": "2026-11-20",
-   "anterior": "2026-11-17",
+   "fecha": "2026-11-29",
+   "anterior": "2026-11-20",
    "filas": [
     {
      "rank": 1,
      "model_name": "GPT-Image-2.5 Sunburst",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1428.9586,
-     "rating_lower": 1424.124,
-     "rating_upper": 1433.7932,
-     "vote_count": 73040
+     "rating": 1429.6716,
+     "rating_lower": 1425.1112,
+     "rating_upper": 1434.232,
+     "vote_count": 83564
     },
     {
      "rank": 2,
      "model_name": "GPT-Image-2.6 Sunburst (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1412.0322,
-     "rating_lower": 1402.9168,
-     "rating_upper": 1421.1476,
-     "vote_count": 7168
+     "rating": 1413.8347,
+     "rating_lower": 1406.8264,
+     "rating_upper": 1420.843,
+     "vote_count": 17768
     },
     {
      "rank": 3,
      "model_name": "GPT-Image-2.5 Flare",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1399.8871,
-     "rating_lower": 1395.1578,
-     "rating_upper": 1404.6164,
-     "vote_count": 72202
+     "rating": 1397.4788,
+     "rating_lower": 1393.0069,
+     "rating_upper": 1401.9507,
+     "vote_count": 82475
     },
     {
      "rank": 4,
-     "model_name": "MAI-Image-2.7",
-     "organization": "microsoft-ai",
-     "license": "Proprietary",
-     "rating": 1384.5172,
-     "rating_lower": 1374.0318,
-     "rating_upper": 1395.0026,
-     "vote_count": 4485
-    },
-    {
-     "rank": 5,
      "model_name": "GPT-Image-2 (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1381.5581,
-     "rating_lower": 1377.8162,
-     "rating_upper": 1385.3001,
-     "vote_count": 112925
+     "rating": 1381.7779,
+     "rating_lower": 1378.1348,
+     "rating_upper": 1385.4209,
+     "vote_count": 117586
+    },
+    {
+     "rank": 5,
+     "model_name": "MAI-Image-2.7",
+     "organization": "microsoft-ai",
+     "license": "Proprietary",
+     "rating": 1377.9479,
+     "rating_lower": 1369.5932,
+     "rating_upper": 1386.3025,
+     "vote_count": 8358
     },
     {
      "rank": 6,
      "model_name": "GPT-Image-2.6 Flare (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1376.3421,
-     "rating_lower": 1367.2374,
-     "rating_upper": 1385.4469,
-     "vote_count": 7042
+     "rating": 1376.5594,
+     "rating_lower": 1369.5624,
+     "rating_upper": 1383.5565,
+     "vote_count": 17485
     },
     {
      "rank": 7,
      "model_name": "MAI-Image-2.6",
      "organization": "microsoft-ai",
      "license": "Proprietary",
-     "rating": 1328.9997,
-     "rating_lower": 1324.0302,
-     "rating_upper": 1333.9692,
-     "vote_count": 43475
+     "rating": 1328.8626,
+     "rating_lower": 1323.9458,
+     "rating_upper": 1333.7795,
+     "vote_count": 43560
     },
     {
      "rank": 8,
      "model_name": "Grok Imagine Image 2.0",
      "organization": "xai",
      "license": "Proprietary",
-     "rating": 1318.2035,
-     "rating_lower": 1310.7103,
-     "rating_upper": 1325.6968,
-     "vote_count": 9877
+     "rating": 1317.5646,
+     "rating_lower": 1310.1073,
+     "rating_upper": 1325.0218,
+     "vote_count": 9912
     },
     {
      "rank": 9,
      "model_name": "Gemini Nano Banana 2.1",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1305.0111,
-     "rating_lower": 1299.9485,
-     "rating_upper": 1310.0736,
-     "vote_count": 45471
+     "rating": 1305.4618,
+     "rating_lower": 1300.7364,
+     "rating_upper": 1310.1872,
+     "vote_count": 56387
     },
     {
      "rank": 10,
      "model_name": "Reve 2.1",
      "organization": "reve",
      "license": "Proprietary",
-     "rating": 1301.6289,
-     "rating_lower": 1293.9951,
-     "rating_upper": 1309.2626,
-     "vote_count": 7896
+     "rating": 1301.7247,
+     "rating_lower": 1294.1019,
+     "rating_upper": 1309.3476,
+     "vote_count": 7906
     },
     {
      "rank": 11,
-     "model_name": "Grok Imagine Image 2.0 (20260801)",
-     "organization": "xai",
+     "model_name": "Seedream 5.5",
+     "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1288.3226,
-     "rating_lower": 1283.4349,
-     "rating_upper": 1293.2102,
-     "vote_count": 41806
+     "rating": 1296.3953,
+     "rating_lower": 1288.3206,
+     "rating_upper": 1304.4701,
+     "vote_count": 9209
     },
     {
      "rank": 12,
-     "model_name": "Reve 2.0",
-     "organization": "reve",
+     "model_name": "Grok Imagine Image 2.0 (20260801)",
+     "organization": "xai",
      "license": "Proprietary",
-     "rating": 1268.2783,
-     "rating_lower": 1262.0314,
-     "rating_upper": 1274.5252,
-     "vote_count": 15283
+     "rating": 1288.7411,
+     "rating_lower": 1284.1012,
+     "rating_upper": 1293.3811,
+     "vote_count": 48148
     },
     {
      "rank": 13,
-     "model_name": "Muse Image",
-     "organization": "meta",
+     "model_name": "Reve 2.0",
+     "organization": "reve",
      "license": "Proprietary",
-     "rating": 1265.3706,
-     "rating_lower": 1261.0323,
-     "rating_upper": 1269.7088,
-     "vote_count": 64207
+     "rating": 1268.1902,
+     "rating_lower": 1261.9475,
+     "rating_upper": 1274.4328,
+     "vote_count": 15268
     },
     {
      "rank": 14,
-     "model_name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-     "organization": "google",
+     "model_name": "Muse Image",
+     "organization": "meta",
      "license": "Proprietary",
-     "rating": 1256.4077,
-     "rating_lower": 1252.7015,
-     "rating_upper": 1260.1139,
-     "vote_count": 87077
+     "rating": 1265.2477,
+     "rating_lower": 1261.0386,
+     "rating_upper": 1269.4569,
+     "vote_count": 68888
     },
     {
      "rank": 15,
-     "model_name": "Qwen-Image-3.0-Pro",
-     "organization": "alibaba",
+     "model_name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1253.9216,
-     "rating_lower": 1247.3102,
-     "rating_upper": 1260.533,
-     "vote_count": 10900
+     "rating": 1256.8411,
+     "rating_lower": 1253.2341,
+     "rating_upper": 1260.4481,
+     "vote_count": 93411
     },
     {
      "rank": 16,
-     "model_name": "MAI-Image-2.5",
-     "organization": "microsoft-ai",
+     "model_name": "Qwen-Image-3.0-Pro",
+     "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1252.6329,
-     "rating_lower": 1248.3893,
-     "rating_upper": 1256.8766,
-     "vote_count": 58993
+     "rating": 1253.7453,
+     "rating_lower": 1247.1486,
+     "rating_upper": 1260.342,
+     "vote_count": 10930
     },
     {
      "rank": 17,
-     "model_name": "Gemini 3.1 Flash-Lite Image (nano-banana-2-lite)",
-     "organization": "google",
+     "model_name": "MAI-Image-2.5",
+     "organization": "microsoft-ai",
      "license": "Proprietary",
-     "rating": 1249.1311,
-     "rating_lower": 1243.0531,
-     "rating_upper": 1255.2091,
-     "vote_count": 17106
+     "rating": 1252.4874,
+     "rating_lower": 1248.2468,
+     "rating_upper": 1256.7279,
+     "vote_count": 59013
     },
     {
      "rank": 18,
-     "model_name": "Seedream 5.0 Pro",
-     "organization": "bytedance",
+     "model_name": "Gemini 3.1 Flash-Lite Image (nano-banana-2-lite)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1247.472,
-     "rating_lower": 1243.7901,
-     "rating_upper": 1251.154,
-     "vote_count": 116091
+     "rating": 1249.1997,
+     "rating_lower": 1243.1199,
+     "rating_upper": 1255.2795,
+     "vote_count": 17123
     },
     {
      "rank": 19,
-     "model_name": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
-     "organization": "google",
+     "model_name": "Seedream 5.0 Pro",
+     "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1245.7799,
-     "rating_lower": 1242.744,
-     "rating_upper": 1248.8157,
-     "vote_count": 184539
+     "rating": 1247.4727,
+     "rating_lower": 1243.9312,
+     "rating_upper": 1251.0143,
+     "vote_count": 122298
     },
     {
      "rank": 20,
-     "model_name": "GPT-Image-1.5 (High Fidelity)",
-     "organization": "openai",
+     "model_name": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1236.0022,
-     "rating_lower": 1232.931,
-     "rating_upper": 1239.0735,
-     "vote_count": 169182
+     "rating": 1245.9037,
+     "rating_lower": 1242.8734,
+     "rating_upper": 1248.934,
+     "vote_count": 184626
     },
     {
      "rank": 21,
-     "model_name": "Gemini 3 Pro Image Preview (nano-banana-pro)",
-     "organization": "google",
+     "model_name": "GPT-Image-1.5 (High Fidelity)",
+     "organization": "openai",
      "license": "Proprietary",
-     "rating": 1231.1281,
-     "rating_lower": 1226.1917,
-     "rating_upper": 1236.0646,
-     "vote_count": 83746
+     "rating": 1235.951,
+     "rating_lower": 1232.8818,
+     "rating_upper": 1239.0203,
+     "vote_count": 169093
     },
     {
      "rank": 22,
-     "model_name": "Qwen-Image-2.1",
-     "organization": "alibaba",
-     "license": "qwen-research",
-     "rating": 1226.853,
-     "rating_lower": 1220.5042,
-     "rating_upper": 1233.2019,
-     "vote_count": 17756
+     "model_name": "Gemini 3 Pro Image Preview (nano-banana-pro)",
+     "organization": "google",
+     "license": "Proprietary",
+     "rating": 1231.1594,
+     "rating_lower": 1226.2225,
+     "rating_upper": 1236.0964,
+     "vote_count": 83714
     },
     {
      "rank": 23,
-     "model_name": "Ideogram 4.0 (Quality)",
-     "organization": "ideogram",
-     "license": "Ideogram Open Model",
-     "rating": 1199.9167,
-     "rating_lower": 1196.3116,
-     "rating_upper": 1203.5217,
-     "vote_count": 86791
+     "model_name": "Qwen-Image-2.1",
+     "organization": "alibaba",
+     "license": "qwen-research",
+     "rating": 1226.8101,
+     "rating_lower": 1220.4715,
+     "rating_upper": 1233.1487,
+     "vote_count": 17758
     },
     {
      "rank": 24,
      "model_name": "MiniMax H3-Image",
      "organization": "minimax",
      "license": "minimax-h3-image-community-license-agreement",
-     "rating": 1198.394,
-     "rating_lower": 1187.7316,
-     "rating_upper": 1209.0564,
-     "vote_count": 3281
+     "rating": 1199.3145,
+     "rating_lower": 1188.7135,
+     "rating_upper": 1209.9155,
+     "vote_count": 3308
     },
     {
      "rank": 25,
-     "model_name": "Qwen-Image-2.0-Pro (2026-06-22)",
-     "organization": "alibaba",
-     "license": "Proprietary",
-     "rating": 1190.3305,
-     "rating_lower": 1184.3923,
-     "rating_upper": 1196.2688,
-     "vote_count": 12645
+     "model_name": "Ideogram 4.0 (Quality)",
+     "organization": "ideogram",
+     "license": "Ideogram Open Model",
+     "rating": 1198.4957,
+     "rating_lower": 1195.008,
+     "rating_upper": 1201.9834,
+     "vote_count": 93411
     }
    ],
    "cambios": []
@@ -785,258 +785,258 @@
    "nombre": "Image Edit · Overall",
    "subconjunto": "image_edit",
    "categoria": "overall",
-   "fecha": "2026-11-17",
-   "anterior": "2026-11-12",
+   "fecha": "2026-11-29",
+   "anterior": "2026-11-17",
    "filas": [
     {
      "rank": 1,
      "model_name": "GPT-Image-2.5 Sunburst",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1518.6234,
-     "rating_lower": 1514.2008,
-     "rating_upper": 1523.0459,
-     "vote_count": 140743
+     "rating": 1519.0071,
+     "rating_lower": 1514.8858,
+     "rating_upper": 1523.1283,
+     "vote_count": 172922
     },
     {
      "rank": 2,
      "model_name": "GPT-Image-2.5 Flare",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1483.6157,
-     "rating_lower": 1479.3762,
-     "rating_upper": 1487.8551,
-     "vote_count": 137820
+     "rating": 1484.2783,
+     "rating_lower": 1480.3375,
+     "rating_upper": 1488.2191,
+     "vote_count": 170007
     },
     {
      "rank": 3,
      "model_name": "GPT-Image-2.6 Sunburst (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1480.7106,
-     "rating_lower": 1473.7235,
-     "rating_upper": 1487.6977,
-     "vote_count": 16881
+     "rating": 1480.364,
+     "rating_lower": 1474.7746,
+     "rating_upper": 1485.9533,
+     "vote_count": 51545
     },
     {
      "rank": 4,
      "model_name": "MAI-Image-2.7",
      "organization": "microsoft-ai",
      "license": "Proprietary",
-     "rating": 1475.484,
-     "rating_lower": 1464.4618,
-     "rating_upper": 1486.5062,
-     "vote_count": 3007
+     "rating": 1472.0575,
+     "rating_lower": 1465.1481,
+     "rating_upper": 1478.9669,
+     "vote_count": 18196
     },
     {
      "rank": 5,
      "model_name": "GPT-Image-2 (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1461.5215,
-     "rating_lower": 1458.5825,
-     "rating_upper": 1464.4606,
-     "vote_count": 371930
+     "rating": 1460.8885,
+     "rating_lower": 1458.0626,
+     "rating_upper": 1463.7144,
+     "vote_count": 398324
     },
     {
      "rank": 6,
      "model_name": "GPT-Image-2.6 Flare (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1460.6949,
-     "rating_lower": 1453.9169,
-     "rating_upper": 1467.473,
-     "vote_count": 16830
+     "rating": 1458.4551,
+     "rating_lower": 1453.0279,
+     "rating_upper": 1463.8823,
+     "vote_count": 51000
     },
     {
      "rank": 7,
      "model_name": "Grok Imagine Image 2.0",
      "organization": "xai",
      "license": "Proprietary",
-     "rating": 1437.3657,
-     "rating_lower": 1431.6016,
-     "rating_upper": 1443.1298,
-     "vote_count": 33908
+     "rating": 1437.9311,
+     "rating_lower": 1432.158,
+     "rating_upper": 1443.7043,
+     "vote_count": 33806
     },
     {
      "rank": 8,
      "model_name": "MAI-Image-2.6",
      "organization": "microsoft-ai",
      "license": "Proprietary",
-     "rating": 1427.4354,
-     "rating_lower": 1422.7731,
-     "rating_upper": 1432.0977,
-     "vote_count": 82671
+     "rating": 1427.303,
+     "rating_lower": 1422.5944,
+     "rating_upper": 1432.0117,
+     "vote_count": 82523
     },
     {
      "rank": 9,
-     "model_name": "Gemini Nano Banana 2.1",
-     "organization": "google",
-     "license": "Proprietary",
-     "rating": 1427.1731,
-     "rating_lower": 1421.2103,
-     "rating_upper": 1433.1358,
-     "vote_count": 12041
-    },
-    {
-     "rank": 10,
      "model_name": "Grok Imagine Image 2.0 (20260801)",
      "organization": "xai",
      "license": "Proprietary",
-     "rating": 1418.6107,
-     "rating_lower": 1414.6281,
-     "rating_upper": 1422.5933,
-     "vote_count": 144482
+     "rating": 1418.8542,
+     "rating_lower": 1415.1382,
+     "rating_upper": 1422.5702,
+     "vote_count": 178851
+    },
+    {
+     "rank": 10,
+     "model_name": "Gemini Nano Banana 2.1",
+     "organization": "google",
+     "license": "Proprietary",
+     "rating": 1416.8343,
+     "rating_lower": 1413.0804,
+     "rating_upper": 1420.5882,
+     "vote_count": 215621
     },
     {
      "rank": 11,
-     "model_name": "Krea 3 Ultra",
-     "organization": "krea",
+     "model_name": "Seedream 5.5",
+     "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1411.6905,
-     "rating_lower": 1400.1332,
-     "rating_upper": 1423.2478,
-     "vote_count": 2625
+     "rating": 1415.1675,
+     "rating_lower": 1409.3371,
+     "rating_upper": 1420.9979,
+     "vote_count": 25390
     },
     {
      "rank": 12,
-     "model_name": "MAI-Image-2.5",
-     "organization": "microsoft-ai",
+     "model_name": "Krea 3 Ultra",
+     "organization": "krea",
      "license": "Proprietary",
-     "rating": 1400.3009,
-     "rating_lower": 1396.5467,
-     "rating_upper": 1404.0551,
-     "vote_count": 183259
+     "rating": 1411.4219,
+     "rating_lower": 1399.8445,
+     "rating_upper": 1422.9993,
+     "vote_count": 2620
     },
     {
      "rank": 13,
      "model_name": "Muse Image",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1399.9935,
-     "rating_lower": 1396.3439,
-     "rating_upper": 1403.643,
-     "vote_count": 211112
+     "rating": 1400.3193,
+     "rating_lower": 1396.8506,
+     "rating_upper": 1403.788,
+     "vote_count": 234116
     },
     {
      "rank": 14,
-     "model_name": "Seedream 5.0 Pro",
-     "organization": "bytedance",
+     "model_name": "MAI-Image-2.5",
+     "organization": "microsoft-ai",
      "license": "Proprietary",
-     "rating": 1391.949,
-     "rating_lower": 1388.8695,
-     "rating_upper": 1395.0284,
-     "vote_count": 358335
+     "rating": 1400.1642,
+     "rating_lower": 1396.4116,
+     "rating_upper": 1403.9168,
+     "vote_count": 183267
     },
     {
      "rank": 15,
-     "model_name": "Grok Imagine Image (Quality, 20260519)",
-     "organization": "xai",
+     "model_name": "Seedream 5.0 Pro",
+     "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1391.2188,
-     "rating_lower": 1385.569,
-     "rating_upper": 1396.8686,
-     "vote_count": 37096
+     "rating": 1391.5065,
+     "rating_lower": 1388.572,
+     "rating_upper": 1394.441,
+     "vote_count": 391837
     },
     {
      "rank": 16,
-     "model_name": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
-     "organization": "google",
+     "model_name": "Grok Imagine Image (Quality, 20260519)",
+     "organization": "xai",
      "license": "Proprietary",
-     "rating": 1390.7735,
-     "rating_lower": 1388.2246,
-     "rating_upper": 1393.3224,
-     "vote_count": 682032
+     "rating": 1391.4465,
+     "rating_lower": 1385.7946,
+     "rating_upper": 1397.0984,
+     "vote_count": 37121
     },
     {
      "rank": 17,
-     "model_name": "ChatGPT Image Latest (High Fidelity, 20251216)",
-     "organization": "openai",
+     "model_name": "Gemini 3 Pro Image (nano-banana-pro, 2K)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1387.4766,
-     "rating_lower": 1384.8248,
-     "rating_upper": 1390.1283,
-     "vote_count": 657235
+     "rating": 1390.9887,
+     "rating_lower": 1388.4239,
+     "rating_upper": 1393.5535,
+     "vote_count": 681684
     },
     {
      "rank": 18,
-     "model_name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
-     "organization": "google",
+     "model_name": "ChatGPT Image Latest (High Fidelity, 20251216)",
+     "organization": "openai",
      "license": "Proprietary",
-     "rating": 1386.867,
-     "rating_lower": 1383.7681,
-     "rating_upper": 1389.9659,
-     "vote_count": 268179
+     "rating": 1387.5901,
+     "rating_lower": 1384.9295,
+     "rating_upper": 1390.2508,
+     "vote_count": 656795
     },
     {
      "rank": 19,
-     "model_name": "Gemini 3 Pro Image Preview (nano-banana-pro)",
+     "model_name": "Gemini 3.1 Flash Image (nano-banana-2, Web Search)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1384.8128,
-     "rating_lower": 1381.9412,
-     "rating_upper": 1387.6845,
-     "vote_count": 532373
+     "rating": 1387.0513,
+     "rating_lower": 1383.9371,
+     "rating_upper": 1390.1656,
+     "vote_count": 268103
     },
     {
      "rank": 20,
-     "model_name": "Reve 2.1",
-     "organization": "reve",
+     "model_name": "Gemini 3 Pro Image Preview (nano-banana-pro)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1372.777,
-     "rating_lower": 1366.6317,
-     "rating_upper": 1378.9223,
-     "vote_count": 19872
+     "rating": 1384.8279,
+     "rating_lower": 1381.9522,
+     "rating_upper": 1387.7036,
+     "vote_count": 532053
     },
     {
      "rank": 21,
-     "model_name": "GPT-Image-1.5 (High Fidelity)",
-     "organization": "openai",
+     "model_name": "Reve 2.1",
+     "organization": "reve",
      "license": "Proprietary",
-     "rating": 1367.2582,
-     "rating_lower": 1364.6696,
-     "rating_upper": 1369.8468,
-     "vote_count": 682072
+     "rating": 1372.872,
+     "rating_lower": 1366.7453,
+     "rating_upper": 1378.9987,
+     "vote_count": 19903
     },
     {
      "rank": 22,
-     "model_name": "Qwen-Image-2.1",
-     "organization": "alibaba",
-     "license": "qwen-research",
-     "rating": 1363.2486,
-     "rating_lower": 1357.1036,
-     "rating_upper": 1369.3937,
-     "vote_count": 37959
+     "model_name": "GPT-Image-1.5 (High Fidelity)",
+     "organization": "openai",
+     "license": "Proprietary",
+     "rating": 1367.4585,
+     "rating_lower": 1364.8599,
+     "rating_upper": 1370.0571,
+     "vote_count": 681522
     },
     {
      "rank": 23,
-     "model_name": "Reve 2.0",
-     "organization": "reve",
-     "license": "Proprietary",
-     "rating": 1359.1405,
-     "rating_lower": 1352.614,
-     "rating_upper": 1365.667,
-     "vote_count": 18599
+     "model_name": "Qwen-Image-2.1",
+     "organization": "alibaba",
+     "license": "qwen-research",
+     "rating": 1363.0361,
+     "rating_lower": 1356.8201,
+     "rating_upper": 1369.2521,
+     "vote_count": 37914
     },
     {
      "rank": 24,
-     "model_name": "MiniMax H3-Image",
-     "organization": "minimax",
-     "license": "minimax-h3-image-community-license-agreement",
-     "rating": 1358.1839,
-     "rating_lower": 1349.2205,
-     "rating_upper": 1367.1473,
-     "vote_count": 5134
+     "model_name": "Reve 2.0",
+     "organization": "reve",
+     "license": "Proprietary",
+     "rating": 1359.3054,
+     "rating_lower": 1352.7746,
+     "rating_upper": 1365.8363,
+     "vote_count": 18603
     },
     {
      "rank": 25,
-     "model_name": "Ideogram 4.5",
-     "organization": "ideogram",
-     "license": "Proprietary",
-     "rating": 1346.7886,
-     "rating_lower": 1342.7135,
-     "rating_upper": 1350.8637,
-     "vote_count": 120488
+     "model_name": "MiniMax H3-Image",
+     "organization": "minimax",
+     "license": "minimax-h3-image-community-license-agreement",
+     "rating": 1358.7252,
+     "rating_lower": 1349.7608,
+     "rating_upper": 1367.6896,
+     "vote_count": 5110
     }
    ],
    "cambios": []
