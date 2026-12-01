@@ -1045,258 +1045,258 @@
    "nombre": "Text-to-Video · Overall",
    "subconjunto": "text_to_video",
    "categoria": "overall",
-   "fecha": "2026-11-09",
-   "anterior": "2026-11-08",
+   "fecha": "2026-11-30",
+   "anterior": "2026-11-09",
    "filas": [
     {
      "rank": 1,
      "model_name": "Gemini Omni 1.2 Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1540.077,
-     "rating_lower": 1524.4588,
-     "rating_upper": 1555.6952,
-     "vote_count": 1714
+     "rating": 1540.6472,
+     "rating_lower": 1532.2772,
+     "rating_upper": 1549.0172,
+     "vote_count": 32626
     },
     {
      "rank": 2,
      "model_name": "Gemini Omni 1.1 Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1512.9672,
-     "rating_lower": 1497.6434,
-     "rating_upper": 1528.291,
-     "vote_count": 1792
+     "rating": 1513.5891,
+     "rating_lower": 1498.2515,
+     "rating_upper": 1528.9267,
+     "vote_count": 1786
     },
     {
      "rank": 3,
      "model_name": "gemini-omni-flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1509.4124,
-     "rating_lower": 1500.9789,
-     "rating_upper": 1517.8458,
-     "vote_count": 46707
+     "rating": 1510.8163,
+     "rating_lower": 1502.8385,
+     "rating_upper": 1518.7941,
+     "vote_count": 57873
     },
     {
      "rank": 4,
-     "model_name": "FLUX 3 Video",
-     "organization": "bfl",
+     "model_name": "kling-4.0-20261103",
+     "organization": "kling",
      "license": "Proprietary",
-     "rating": 1491.0549,
-     "rating_lower": 1474.0209,
-     "rating_upper": 1508.0888,
-     "vote_count": 1314
+     "rating": 1505.4278,
+     "rating_lower": 1489.0942,
+     "rating_upper": 1521.7615,
+     "vote_count": 1366
     },
     {
      "rank": 5,
      "model_name": "Grok Imagine Video 1.5",
      "organization": "xai",
      "license": "Proprietary",
-     "rating": 1487.5009,
-     "rating_lower": 1468.9101,
-     "rating_upper": 1506.0918,
-     "vote_count": 1249
+     "rating": 1487.3794,
+     "rating_lower": 1468.8212,
+     "rating_upper": 1505.9377,
+     "vote_count": 1248
     },
     {
      "rank": 6,
-     "model_name": "Dreamina Seedance 2.0 (720p)",
-     "organization": "bytedance",
-     "license": "Proprietary",
-     "rating": 1483.3843,
-     "rating_lower": 1475.5085,
-     "rating_upper": 1491.2601,
-     "vote_count": 72137
-    },
-    {
-     "rank": 7,
      "model_name": "Dreamina Seedance 2.5 (720p)",
      "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1479.4978,
-     "rating_lower": 1471.2149,
-     "rating_upper": 1487.7807,
-     "vote_count": 25421
+     "rating": 1487.0132,
+     "rating_lower": 1479.5167,
+     "rating_upper": 1494.5098,
+     "vote_count": 35571
+    },
+    {
+     "rank": 7,
+     "model_name": "Dreamina Seedance 2.0 (720p)",
+     "organization": "bytedance",
+     "license": "Proprietary",
+     "rating": 1479.7959,
+     "rating_lower": 1472.41,
+     "rating_upper": 1487.1818,
+     "vote_count": 81098
     },
     {
      "rank": 8,
      "model_name": "Wan 3.0",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1476.2067,
-     "rating_lower": 1464.652,
-     "rating_upper": 1487.7615,
-     "vote_count": 3060
+     "rating": 1476.3577,
+     "rating_lower": 1464.8176,
+     "rating_upper": 1487.8978,
+     "vote_count": 3057
     },
     {
      "rank": 9,
-     "model_name": "SkyReels V4",
-     "organization": "skyreel",
-     "license": "Proprietary",
-     "rating": 1458.7321,
-     "rating_lower": 1440.4291,
-     "rating_upper": 1477.0351,
-     "vote_count": 1060
-    },
-    {
-     "rank": 10,
      "model_name": "Muse Video",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1457.1311,
-     "rating_lower": 1442.5674,
-     "rating_upper": 1471.6947,
-     "vote_count": 2225
+     "rating": 1458.3033,
+     "rating_lower": 1443.6769,
+     "rating_upper": 1472.9296,
+     "vote_count": 2223
+    },
+    {
+     "rank": 10,
+     "model_name": "SkyReels V4",
+     "organization": "skyreel",
+     "license": "Proprietary",
+     "rating": 1457.7718,
+     "rating_lower": 1439.4302,
+     "rating_upper": 1476.1133,
+     "vote_count": 1055
     },
     {
      "rank": 11,
      "model_name": "MiniMax H3",
      "organization": "minimax",
      "license": "minimax-h3-community-license-agreement",
-     "rating": 1455.9218,
-     "rating_lower": 1447.7752,
-     "rating_upper": 1464.0684,
-     "vote_count": 29257
+     "rating": 1456.2961,
+     "rating_lower": 1448.7134,
+     "rating_upper": 1463.8788,
+     "vote_count": 39543
     },
     {
      "rank": 12,
-     "model_name": "HappyHorse 1.0",
-     "organization": "aorizon",
+     "model_name": "FLUX 3 Video",
+     "organization": "bfl",
      "license": "Proprietary",
-     "rating": 1428.6597,
-     "rating_lower": 1416.177,
-     "rating_upper": 1441.1425,
-     "vote_count": 22896
+     "rating": 1456.1192,
+     "rating_lower": 1448.469,
+     "rating_upper": 1463.7694,
+     "vote_count": 40428
     },
     {
      "rank": 13,
-     "model_name": "Sora 2 Pro",
-     "organization": "openai",
+     "model_name": "HappyHorse 1.0",
+     "organization": "aorizon",
      "license": "Proprietary",
-     "rating": 1366.9587,
-     "rating_lower": 1360.3443,
-     "rating_upper": 1373.5731,
-     "vote_count": 55965
+     "rating": 1428.4005,
+     "rating_lower": 1415.9119,
+     "rating_upper": 1440.889,
+     "vote_count": 22893
     },
     {
      "rank": 14,
-     "model_name": "Veo 3.1 (Audio)",
-     "organization": "google",
+     "model_name": "Sora 2 Pro",
+     "organization": "openai",
      "license": "Proprietary",
-     "rating": 1363.3715,
-     "rating_lower": 1348.9718,
-     "rating_upper": 1377.7712,
-     "vote_count": 13790
+     "rating": 1367.5849,
+     "rating_lower": 1360.9753,
+     "rating_upper": 1374.1945,
+     "vote_count": 55887
     },
     {
      "rank": 15,
-     "model_name": "Veo 3.1 (Audio, 1080p)",
+     "model_name": "Veo 3.1 (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1362.5699,
-     "rating_lower": 1352.3787,
-     "rating_upper": 1372.7611,
-     "vote_count": 25636
+     "rating": 1363.5976,
+     "rating_lower": 1349.1825,
+     "rating_upper": 1378.0127,
+     "vote_count": 13779
     },
     {
      "rank": 16,
-     "model_name": "Veo 3.1 Fast (Audio)",
+     "model_name": "Veo 3.1 (Audio, 1080p)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1361.1167,
-     "rating_lower": 1350.6891,
-     "rating_upper": 1371.5444,
-     "vote_count": 40278
+     "rating": 1362.3279,
+     "rating_lower": 1352.1217,
+     "rating_upper": 1372.534,
+     "vote_count": 25624
     },
     {
      "rank": 17,
-     "model_name": "Veo 3.1 Fast (Audio, 1080p)",
+     "model_name": "Veo 3.1 Fast (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1358.7981,
-     "rating_lower": 1348.9718,
-     "rating_upper": 1368.6245,
-     "vote_count": 26483
+     "rating": 1361.137,
+     "rating_lower": 1350.7126,
+     "rating_upper": 1371.5614,
+     "vote_count": 40225
     },
     {
      "rank": 18,
-     "model_name": "Veo 3 Fast (Audio)",
+     "model_name": "Veo 3.1 Fast (Audio, 1080p)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1347.2201,
-     "rating_lower": 1335.9295,
-     "rating_upper": 1358.5106,
-     "vote_count": 25277
+     "rating": 1359.1352,
+     "rating_lower": 1349.307,
+     "rating_upper": 1368.9634,
+     "vote_count": 26456
     },
     {
      "rank": 19,
-     "model_name": "Sora 2",
-     "organization": "openai",
+     "model_name": "Veo 3 Fast (Audio)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1342.2415,
-     "rating_lower": 1336.1895,
-     "rating_upper": 1348.2936,
-     "vote_count": 73992
+     "rating": 1347.6405,
+     "rating_lower": 1336.334,
+     "rating_upper": 1358.947,
+     "vote_count": 25270
     },
     {
      "rank": 20,
-     "model_name": "Grok Imagine Video (720p)",
-     "organization": "xai",
+     "model_name": "Sora 2",
+     "organization": "openai",
      "license": "Proprietary",
-     "rating": 1340.9398,
-     "rating_lower": 1334.7115,
-     "rating_upper": 1347.1681,
-     "vote_count": 190109
+     "rating": 1342.461,
+     "rating_lower": 1336.4282,
+     "rating_upper": 1348.4938,
+     "vote_count": 73905
     },
     {
      "rank": 21,
-     "model_name": "Veo 3 (Audio)",
-     "organization": "google",
+     "model_name": "Grok Imagine Video (720p)",
+     "organization": "xai",
      "license": "Proprietary",
-     "rating": 1340.3313,
-     "rating_lower": 1327.721,
-     "rating_upper": 1352.9415,
-     "vote_count": 19032
+     "rating": 1340.4724,
+     "rating_lower": 1334.4783,
+     "rating_upper": 1346.4665,
+     "vote_count": 202294
     },
     {
      "rank": 22,
-     "model_name": "Wan 2.7",
-     "organization": "alibaba",
+     "model_name": "Veo 3 (Audio)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1336.9315,
-     "rating_lower": 1329.9363,
-     "rating_upper": 1343.9266,
-     "vote_count": 48517
+     "rating": 1340.235,
+     "rating_lower": 1327.6069,
+     "rating_upper": 1352.8631,
+     "vote_count": 19032
     },
     {
      "rank": 23,
-     "model_name": "Wan 2.6",
+     "model_name": "Wan 2.7",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1323.5049,
-     "rating_lower": 1316.45,
-     "rating_upper": 1330.5599,
-     "vote_count": 75753
+     "rating": 1337.3031,
+     "rating_lower": 1330.6341,
+     "rating_upper": 1343.9722,
+     "vote_count": 59572
     },
     {
      "rank": 24,
-     "model_name": "Seedance 1.5 Pro",
-     "organization": "bytedance",
+     "model_name": "Wan 2.6",
+     "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1256.1264,
-     "rating_lower": 1249.445,
-     "rating_upper": 1262.8078,
-     "vote_count": 77992
+     "rating": 1324.9841,
+     "rating_lower": 1318.1697,
+     "rating_upper": 1331.7986,
+     "vote_count": 83658
     },
     {
      "rank": 25,
-     "model_name": "Veo 3",
-     "organization": "google",
+     "model_name": "Seedance 1.5 Pro",
+     "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1254.2569,
-     "rating_lower": 1243.0166,
-     "rating_upper": 1265.4972,
-     "vote_count": 15017
+     "rating": 1256.5362,
+     "rating_lower": 1249.8656,
+     "rating_upper": 1263.2068,
+     "vote_count": 77904
     }
    ],
    "cambios": []
@@ -1305,261 +1305,263 @@
    "nombre": "Image-to-Video · Overall",
    "subconjunto": "image_to_video",
    "categoria": "overall",
-   "fecha": "2026-11-09",
-   "anterior": "2026-11-08",
+   "fecha": "2026-11-30",
+   "anterior": "2026-11-09",
    "filas": [
     {
      "rank": 1,
      "model_name": "Gemini Omni 1.2 Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1503.0117,
-     "rating_lower": 1491.1712,
-     "rating_upper": 1514.8521,
-     "vote_count": 2666
+     "rating": 1510.326,
+     "rating_lower": 1504.0037,
+     "rating_upper": 1516.6484,
+     "vote_count": 69629
     },
     {
      "rank": 2,
-     "model_name": "Dreamina Seedance 2.5 (720p)",
-     "organization": "bytedance",
+     "model_name": "kling-4.0-20261103",
+     "organization": "kling",
      "license": "Proprietary",
-     "rating": 1494.0515,
-     "rating_lower": 1486.0056,
-     "rating_upper": 1502.0975,
-     "vote_count": 42724
+     "rating": 1497.8473,
+     "rating_lower": 1478.0383,
+     "rating_upper": 1517.6563,
+     "vote_count": 1380
     },
     {
      "rank": 3,
      "model_name": "MiniMax H3",
      "organization": "minimax",
      "license": "minimax-h3-community-license-agreement",
-     "rating": 1493.361,
-     "rating_lower": 1487.7504,
-     "rating_upper": 1498.9716,
-     "vote_count": 121481
+     "rating": 1495.4272,
+     "rating_lower": 1490.1333,
+     "rating_upper": 1500.7211,
+     "vote_count": 152480
     },
     {
      "rank": 4,
-     "model_name": "Gemini Omni 1.1 Flash",
-     "organization": "google",
+     "model_name": "Dreamina Seedance 2.5 (720p)",
+     "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1487.0295,
-     "rating_lower": 1476.0,
-     "rating_upper": 1498.059,
-     "vote_count": 3725
+     "rating": 1495.1408,
+     "rating_lower": 1488.1456,
+     "rating_upper": 1502.136,
+     "vote_count": 53624
     },
     {
      "rank": 5,
-     "model_name": "Wan 3.0",
-     "organization": "alibaba",
+     "model_name": "Gemini Omni 1.1 Flash",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1481.8424,
-     "rating_lower": 1471.0191,
-     "rating_upper": 1492.6657,
-     "vote_count": 3437
+     "rating": 1487.6998,
+     "rating_lower": 1476.6477,
+     "rating_upper": 1498.7519,
+     "vote_count": 3721
     },
     {
      "rank": 6,
-     "model_name": "Dreamina Seedance 2.0 (720p)",
-     "organization": "bytedance",
+     "model_name": "Wan 3.0",
+     "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1479.9633,
-     "rating_lower": 1472.9358,
-     "rating_upper": 1486.9908,
-     "vote_count": 148231
+     "rating": 1482.7364,
+     "rating_lower": 1471.9364,
+     "rating_upper": 1493.5365,
+     "vote_count": 3440
     },
     {
      "rank": 7,
-     "model_name": "SkyReels V4",
-     "organization": "skyreel",
+     "model_name": "Dreamina Seedance 2.0 (720p)",
+     "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1475.3285,
-     "rating_lower": 1459.7069,
-     "rating_upper": 1490.9502,
-     "vote_count": 1542
+     "rating": 1478.8819,
+     "rating_lower": 1472.1667,
+     "rating_upper": 1485.5971,
+     "vote_count": 158884
     },
     {
      "rank": 8,
-     "model_name": "gemini-omni-flash",
-     "organization": "google",
+     "model_name": "SkyReels V4",
+     "organization": "skyreel",
      "license": "Proprietary",
-     "rating": 1462.7622,
-     "rating_lower": 1457.2385,
-     "rating_upper": 1468.2858,
-     "vote_count": 136190
+     "rating": 1477.4813,
+     "rating_lower": 1461.7677,
+     "rating_upper": 1493.1948,
+     "vote_count": 1539
     },
     {
      "rank": 9,
-     "model_name": "HiDream-O1-Video-1.0",
-     "organization": "hidream",
+     "model_name": "gemini-omni-flash",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1457.9052,
-     "rating_lower": 1449.3131,
-     "rating_upper": 1466.4973,
-     "vote_count": 25149
+     "rating": 1466.132,
+     "rating_lower": 1460.7232,
+     "rating_upper": 1471.5408,
+     "vote_count": 158868
     },
     {
      "rank": 10,
-     "model_name": "Grok Imagine Video 1.5 (720p)",
-     "organization": "xai",
+     "model_name": "HiDream-O1-Video-1.0",
+     "organization": "hidream",
      "license": "Proprietary",
-     "rating": 1453.3296,
-     "rating_lower": 1448.7434,
-     "rating_upper": 1457.9158,
-     "vote_count": 197120
+     "rating": 1456.6508,
+     "rating_lower": 1447.3403,
+     "rating_upper": 1465.9614,
+     "vote_count": 29590
     },
     {
      "rank": 11,
-     "model_name": "FLUX 3 Video (20260811)",
-     "organization": "bfl",
+     "model_name": "Grok Imagine Video 1.5 (720p)",
+     "organization": "xai",
      "license": "Proprietary",
-     "rating": 1451.4449,
-     "rating_lower": 1445.5945,
-     "rating_upper": 1457.2952,
-     "vote_count": 84298
+     "rating": 1452.994,
+     "rating_lower": 1448.6108,
+     "rating_upper": 1457.3771,
+     "vote_count": 225027
     },
     {
      "rank": 12,
-     "model_name": "HappyHorse 1.0",
-     "organization": "aorizon",
+     "model_name": "FLUX 3 Video (20260811)",
+     "organization": "bfl",
      "license": "Proprietary",
-     "rating": 1442.9433,
-     "rating_lower": 1432.7095,
-     "rating_upper": 1453.1771,
-     "vote_count": 73331
+     "rating": 1451.3953,
+     "rating_lower": 1446.2623,
+     "rating_upper": 1456.5283,
+     "vote_count": 102637
     },
     {
      "rank": 13,
-     "model_name": "Wan 2.7",
-     "organization": "alibaba",
+     "model_name": "HappyHorse 1.0",
+     "organization": "aorizon",
      "license": "Proprietary",
-     "rating": 1427.0793,
-     "rating_lower": 1421.364,
-     "rating_upper": 1432.7945,
-     "vote_count": 108756
+     "rating": 1443.4643,
+     "rating_lower": 1433.2347,
+     "rating_upper": 1453.6939,
+     "vote_count": 73227
     },
     {
      "rank": 14,
-     "model_name": "Grok Imagine Video (720p)",
-     "organization": "xai",
+     "model_name": "Wan 2.7",
+     "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1410.8656,
-     "rating_lower": 1406.6639,
-     "rating_upper": 1415.0673,
-     "vote_count": 624829
+     "rating": 1429.1948,
+     "rating_lower": 1423.3199,
+     "rating_upper": 1435.0698,
+     "vote_count": 115638
     },
     {
      "rank": 15,
-     "model_name": "Veo 3.1 (Audio)",
-     "organization": "google",
+     "model_name": "Grok Imagine Video (720p)",
+     "organization": "xai",
      "license": "Proprietary",
-     "rating": 1398.5897,
-     "rating_lower": 1388.132,
-     "rating_upper": 1409.0475,
-     "vote_count": 25246
+     "rating": 1409.8139,
+     "rating_lower": 1405.7295,
+     "rating_upper": 1413.8984,
+     "vote_count": 652455
     },
     {
      "rank": 16,
-     "model_name": "Veo 3.1 (Audio, 1080p)",
+     "model_name": "Veo 3.1 (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1388.4025,
-     "rating_lower": 1379.9169,
-     "rating_upper": 1396.8882,
-     "vote_count": 54737
+     "rating": 1398.7808,
+     "rating_lower": 1388.3176,
+     "rating_upper": 1409.2441,
+     "vote_count": 25241
     },
     {
      "rank": 17,
-     "model_name": "Veo 3.1 Fast (Audio)",
+     "model_name": "Veo 3.1 (Audio, 1080p)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1385.9906,
-     "rating_lower": 1377.1713,
-     "rating_upper": 1394.81,
-     "vote_count": 102572
+     "rating": 1388.56,
+     "rating_lower": 1380.0846,
+     "rating_upper": 1397.0354,
+     "vote_count": 54702
     },
     {
      "rank": 18,
-     "model_name": "Grok Imagine Video (480p)",
-     "organization": "xai",
+     "model_name": "Veo 3.1 Fast (Audio)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1385.4369,
-     "rating_lower": 1377.1206,
-     "rating_upper": 1393.7532,
-     "vote_count": 19833
+     "rating": 1386.1841,
+     "rating_lower": 1377.366,
+     "rating_upper": 1395.0022,
+     "vote_count": 102494
     },
     {
      "rank": 19,
-     "model_name": "Veo 3.1 Fast (Audio, 1080p)",
-     "organization": "google",
+     "model_name": "Grok Imagine Video (480p)",
+     "organization": "xai",
      "license": "Proprietary",
-     "rating": 1372.6709,
-     "rating_lower": 1363.3382,
-     "rating_upper": 1382.0035,
-     "vote_count": 56047
+     "rating": 1385.652,
+     "rating_lower": 1377.338,
+     "rating_upper": 1393.966,
+     "vote_count": 19800
     },
     {
      "rank": 20,
-     "model_name": "Vidu Q3 Pro",
-     "organization": "shengshu",
+     "model_name": "Veo 3.1 Fast (Audio, 1080p)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1363.2397,
-     "rating_lower": 1354.6951,
-     "rating_upper": 1371.7842,
-     "vote_count": 38498
+     "rating": 1372.8588,
+     "rating_lower": 1363.5313,
+     "rating_upper": 1382.1863,
+     "vote_count": 56010
     },
     {
      "rank": 21,
-     "model_name": "Kling 3.0 Pro",
-     "organization": "kling",
+     "model_name": "Vidu Q3 Pro",
+     "organization": "shengshu",
      "license": "Proprietary",
-     "rating": 1353.3406,
-     "rating_lower": 1347.9622,
-     "rating_upper": 1358.719,
-     "vote_count": 263258
+     "rating": 1363.2078,
+     "rating_lower": 1354.6698,
+     "rating_upper": 1371.7458,
+     "vote_count": 38459
     },
     {
      "rank": 22,
-     "model_name": "Veo 3 (Audio)",
-     "organization": "google",
+     "model_name": "Kling 3.0 Pro",
+     "organization": "kling",
      "license": "Proprietary",
-     "rating": 1331.2941,
-     "rating_lower": 1319.9215,
-     "rating_upper": 1342.6666,
-     "vote_count": 32395
+     "rating": 1352.7795,
+     "rating_lower": 1347.6422,
+     "rating_upper": 1357.9167,
+     "vote_count": 284635
     },
     {
      "rank": 23,
-     "model_name": "Veo 3 Fast (Audio)",
+     "model_name": "Veo 3 (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1327.3439,
-     "rating_lower": 1317.9108,
-     "rating_upper": 1336.7771,
-     "vote_count": 41228
+     "rating": 1331.3767,
+     "rating_lower": 1319.9958,
+     "rating_upper": 1342.7577,
+     "vote_count": 32395
     },
     {
      "rank": 24,
-     "model_name": "Wan 2.5 Preview",
-     "organization": "alibaba",
+     "model_name": "Veo 3 Fast (Audio)",
+     "organization": "google",
      "license": "Proprietary",
-     "rating": 1321.8711,
-     "rating_lower": 1311.5544,
-     "rating_upper": 1332.1878,
-     "vote_count": 17048
+     "rating": 1327.466,
+     "rating_lower": 1318.0241,
+     "rating_upper": 1336.9079,
+     "vote_count": 41228
     },
     {
      "rank": 25,
-     "model_name": "Wan 2.6",
+     "model_name": "Wan 2.5 Preview",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1309.1316,
-     "rating_lower": 1302.5403,
-     "rating_upper": 1315.7229,
-     "vote_count": 141910
+     "rating": 1321.9966,
+     "rating_lower": 1311.6789,
+     "rating_upper": 1332.3143,
+     "vote_count": 17044
     }
    ],
-   "cambios": []
+   "cambios": [
+    "entra un modelo nuevo, kling-4.0-20261103 (kling), en el puesto 2, entre Gemini Omni 1.2 Flash y MiniMax H3; primero: Gemini Omni 1.2 Flash; a 12 puntos del primero (1498 (±20) frente a 1510 (±6))"
+   ]
   }
  ]
 }
