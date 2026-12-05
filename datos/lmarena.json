@@ -265,207 +265,207 @@
    "nombre": "Agent Arena · Overall",
    "subconjunto": "agent",
    "categoria": "overall",
-   "fecha": "2026-12-03",
-   "anterior": "2026-12-02",
+   "fecha": "2026-12-04",
+   "anterior": "2026-12-03",
    "filas": [
     {
      "rank": 1,
      "model_name": "Claude Fable 5.2 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.3346,
-     "score_ci_lower": 0.2975,
-     "score_ci_upper": 0.3717,
-     "session_count": 9136.0
+     "score": 0.3341,
+     "score_ci_lower": 0.2976,
+     "score_ci_upper": 0.3707,
+     "session_count": 9146.0
     },
     {
      "rank": 2,
      "model_name": "Claude Opus 5.5 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.25,
-     "score_ci_lower": 0.2226,
-     "score_ci_upper": 0.2775,
-     "session_count": 9993.0
+     "score": 0.2471,
+     "score_ci_lower": 0.2197,
+     "score_ci_upper": 0.2744,
+     "session_count": 10003.0
     },
     {
      "rank": 3,
      "model_name": "Gemini 4 Neon (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.2126,
-     "score_ci_lower": 0.1924,
-     "score_ci_upper": 0.2327,
-     "session_count": 9721.0
+     "score": 0.2131,
+     "score_ci_lower": 0.1929,
+     "score_ci_upper": 0.2333,
+     "session_count": 9712.0
     },
     {
      "rank": 4,
      "model_name": "Gemini 4 Carbon (High)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.2045,
-     "score_ci_lower": 0.1948,
-     "score_ci_upper": 0.2142,
-     "session_count": 50204.0
+     "score": 0.2042,
+     "score_ci_lower": 0.1945,
+     "score_ci_upper": 0.2139,
+     "session_count": 50167.0
     },
     {
      "rank": 5,
      "model_name": "GPT-6 Astra (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1826,
-     "score_ci_lower": 0.1556,
-     "score_ci_upper": 0.2097,
-     "session_count": 11824.0
+     "score": 0.1812,
+     "score_ci_lower": 0.1541,
+     "score_ci_upper": 0.2082,
+     "session_count": 11837.0
     },
     {
      "rank": 6,
      "model_name": "Claude Sonnet 5.5 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.1799,
-     "score_ci_lower": 0.1418,
-     "score_ci_upper": 0.2181,
-     "session_count": 6231.0
+     "score": 0.1805,
+     "score_ci_lower": 0.1415,
+     "score_ci_upper": 0.2194,
+     "session_count": 6237.0
     },
     {
      "rank": 7,
      "model_name": "Claude Opus 5.5 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.1767,
-     "score_ci_lower": 0.1618,
-     "score_ci_upper": 0.1915,
-     "session_count": 18741.0
+     "score": 0.1754,
+     "score_ci_lower": 0.1606,
+     "score_ci_upper": 0.1902,
+     "session_count": 18740.0
     },
     {
      "rank": 8,
      "model_name": "Claude Fable 5.1 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.1715,
-     "score_ci_lower": 0.1434,
-     "score_ci_upper": 0.1995,
-     "session_count": 11686.0
+     "score": 0.1717,
+     "score_ci_lower": 0.1438,
+     "score_ci_upper": 0.1996,
+     "session_count": 11685.0
     },
     {
      "rank": 9,
      "model_name": "Gemini 4 Hydrogen (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.1618,
-     "score_ci_lower": 0.1435,
-     "score_ci_upper": 0.1801,
-     "session_count": 12079.0
+     "score": 0.1616,
+     "score_ci_lower": 0.1434,
+     "score_ci_upper": 0.1799,
+     "session_count": 12077.0
     },
     {
      "rank": 10,
-     "model_name": "GPT-6.2 Astra (Max)",
-     "organization": "openai",
-     "license": "Proprietary",
-     "score": 0.1436,
-     "score_ci_lower": 0.1118,
-     "score_ci_upper": 0.1754,
-     "session_count": 7930.0
-    },
-    {
-     "rank": 11,
      "model_name": "GPT-6.1 Sol (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1376,
-     "score_ci_lower": 0.1222,
-     "score_ci_upper": 0.1531,
-     "session_count": 24771.0
+     "score": 0.1372,
+     "score_ci_lower": 0.1215,
+     "score_ci_upper": 0.1529,
+     "session_count": 24789.0
+    },
+    {
+     "rank": 11,
+     "model_name": "GPT-6.2 Astra (Max)",
+     "organization": "openai",
+     "license": "Proprietary",
+     "score": 0.1355,
+     "score_ci_lower": 0.1041,
+     "score_ci_upper": 0.1669,
+     "session_count": 7937.0
     },
     {
      "rank": 12,
      "model_name": "GPT-6.1 Terra (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1316,
-     "score_ci_lower": 0.1171,
-     "score_ci_upper": 0.1461,
-     "session_count": 24998.0
+     "score": 0.1311,
+     "score_ci_lower": 0.1167,
+     "score_ci_upper": 0.1456,
+     "session_count": 25106.0
     },
     {
      "rank": 13,
      "model_name": "Gemini 4 Argon (High)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.1301,
-     "score_ci_lower": 0.1172,
-     "score_ci_upper": 0.1431,
-     "session_count": 40471.0
+     "score": 0.1308,
+     "score_ci_lower": 0.118,
+     "score_ci_upper": 0.1437,
+     "session_count": 40498.0
     },
     {
      "rank": 14,
      "model_name": "GPT-6.2 Sol (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1154,
-     "score_ci_lower": 0.0778,
-     "score_ci_upper": 0.1531,
-     "session_count": 7147.0
+     "score": 0.1135,
+     "score_ci_lower": 0.0755,
+     "score_ci_upper": 0.1515,
+     "session_count": 7158.0
     },
     {
      "rank": 15,
      "model_name": "GPT-6.1 Sol (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1053,
-     "score_ci_lower": 0.0923,
-     "score_ci_upper": 0.1184,
-     "session_count": 20857.0
+     "score": 0.1065,
+     "score_ci_lower": 0.0934,
+     "score_ci_upper": 0.1196,
+     "session_count": 20947.0
     },
     {
      "rank": 16,
      "model_name": "Muse Wonder Full (Max)",
      "organization": "meta",
      "license": "Proprietary",
-     "score": 0.0989,
-     "score_ci_lower": 0.0869,
-     "score_ci_upper": 0.1108,
-     "session_count": 24589.0
+     "score": 0.099,
+     "score_ci_lower": 0.0871,
+     "score_ci_upper": 0.111,
+     "session_count": 24579.0
     },
     {
      "rank": 17,
      "model_name": "MiniMax-M4",
      "organization": "minimax",
      "license": "MiniMax Community License",
-     "score": 0.0938,
-     "score_ci_lower": 0.0525,
-     "score_ci_upper": 0.1351,
-     "session_count": 3894.0
+     "score": 0.0935,
+     "score_ci_lower": 0.0697,
+     "score_ci_upper": 0.1174,
+     "session_count": 10021.0
     },
     {
      "rank": 18,
      "model_name": "Claude Sonnet 5.5 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.0899,
-     "score_ci_lower": 0.0638,
-     "score_ci_upper": 0.116,
-     "session_count": 8879.0
+     "score": 0.0898,
+     "score_ci_lower": 0.0635,
+     "score_ci_upper": 0.1161,
+     "session_count": 8882.0
     },
     {
      "rank": 19,
      "model_name": "Claude Opus 5 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.0778,
-     "score_ci_lower": 0.0589,
-     "score_ci_upper": 0.0967,
-     "session_count": 27168.0
+     "score": 0.0786,
+     "score_ci_lower": 0.0597,
+     "score_ci_upper": 0.0975,
+     "session_count": 27165.0
     },
     {
      "rank": 20,
      "model_name": "Claude Fable 5 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.0771,
-     "score_ci_lower": 0.0607,
-     "score_ci_upper": 0.0935,
+     "score": 0.0778,
+     "score_ci_lower": 0.0612,
+     "score_ci_upper": 0.0944,
      "session_count": 44007.0
     },
     {
@@ -473,30 +473,30 @@
      "model_name": "GPT-6 Sol (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.0762,
-     "score_ci_lower": 0.0558,
-     "score_ci_upper": 0.0967,
-     "session_count": 10819.0
+     "score": 0.0751,
+     "score_ci_lower": 0.0545,
+     "score_ci_upper": 0.0957,
+     "session_count": 10832.0
     },
     {
      "rank": 22,
      "model_name": "Qwen4-Max (xHigh)",
      "organization": "alibaba",
      "license": "Proprietary",
-     "score": 0.0711,
-     "score_ci_lower": 0.051,
-     "score_ci_upper": 0.0912,
-     "session_count": 10901.0
+     "score": 0.0709,
+     "score_ci_lower": 0.0508,
+     "score_ci_upper": 0.0911,
+     "session_count": 10896.0
     },
     {
      "rank": 23,
      "model_name": "Hy4",
      "organization": "tencent",
      "license": "Proprietary",
-     "score": 0.0664,
-     "score_ci_lower": 0.0531,
-     "score_ci_upper": 0.0797,
-     "session_count": 25963.0
+     "score": 0.0663,
+     "score_ci_lower": 0.0529,
+     "score_ci_upper": 0.0796,
+     "session_count": 25951.0
     },
     {
      "rank": 24,
@@ -504,24 +504,22 @@
      "organization": "openai",
      "license": "Proprietary",
      "score": 0.052,
-     "score_ci_lower": 0.0452,
+     "score_ci_lower": 0.045,
      "score_ci_upper": 0.0589,
-     "session_count": 60151.0
+     "session_count": 60637.0
     },
     {
      "rank": 25,
      "model_name": "Kimi K3.1 Pro (Max)",
      "organization": "moonshot",
      "license": "Kimi K3.1 Pro License",
-     "score": 0.0455,
-     "score_ci_lower": 0.0309,
-     "score_ci_upper": 0.06,
-     "session_count": 18804.0
+     "score": 0.0458,
+     "score_ci_lower": 0.0311,
+     "score_ci_upper": 0.0606,
+     "session_count": 19109.0
     }
    ],
-   "cambios": [
-    "entra un modelo nuevo, MiniMax-M4 (minimax), en el puesto 17, entre Muse Wonder Full (Max) y Claude Sonnet 5.5 (High); primero: Claude Fable 5.2 (Max)"
-   ]
+   "cambios": []
   },
   {
    "nombre": "Text-to-Image · Overall",
