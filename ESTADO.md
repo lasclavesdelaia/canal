@@ -1361,3 +1361,20 @@ ideas nuevas de las voces de referencia; y qué hacemos nosotros con ello. Fuera
   - Visto de paso, sin tocar: en PAUTA §4b sigue la línea «LMArena: solo lo que publique la prensa o el laboratorio,
     citándolo (según LMArena, citado por…)», que choca con §4 (scripts/lmarena.py) y con el validador, que rechaza
     «citado por». Propuesta: borrarla.
+
+## 9 dic 2026 — Vigilar Apple Podcasts: dos meses en rojo
+- Causa: Apple retiró el pódcast entre el 12 y el 13 oct 2026 (lookup con 0 resultados, la página de Apple da 404).
+  Causa probable, sin confirmar por Apple: el 12 oct se borró la Release `ep-2026-10-11-progreso`, cuyo MP3 el feed ya
+  había servido. El feed está hoy sano (34 episodios, audios y portada responden). Nadie lo vio porque los 58 correos
+  «Run failed» del 13 oct al 9 dic iban a un buzón que no se lee.
+- Arreglo: `.github/workflows/vigilar_apple.yml` ya no se pone en rojo por estar retirado: abre la incidencia
+  #INCIDENCIA («Apple Podcasts ha retirado «Las claves de la IA»») y la cierra solo cuando Apple lo vuelve a mostrar.
+  Rojo solo si la comprobación misma falla. Run manual RUN en verde.
+- Decisiones tomadas:
+  - Incidencia en lugar de rojo diario: un aviso que se repite cada día en un buzón sin leer es ruido; la incidencia
+    manda un correo al desaparecer y otro al volver, y guarda el estado entre ejecuciones sin ficheros ni caché.
+  - No se quita el botón de Apple de la web: el id no cambia al volver a publicar, así que se arregla con su Publish.
+  - No se pulsa Publish desde una sesión: publicar es de su mano.
+
+## Espera su mano
+- [ ] (2026-12-09) Entrar en Podcasts Connect (podcastsconnect.apple.com) con la cuenta de Apple del canal › «Las claves de la IA» › Refresh y, si sigue retirado, Publish. · Para que el pódcast vuelva a Apple: lleva retirado desde el 13 oct y el botón de Apple de la web da 404.
