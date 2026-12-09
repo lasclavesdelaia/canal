@@ -1368,8 +1368,8 @@ ideas nuevas de las voces de referencia; y qué hacemos nosotros con ello. Fuera
   había servido. El feed está hoy sano (34 episodios, audios y portada responden). Nadie lo vio porque los 58 correos
   «Run failed» del 13 oct al 9 dic iban a un buzón que no se lee.
 - Arreglo: `.github/workflows/vigilar_apple.yml` ya no se pone en rojo por estar retirado: abre la incidencia
-  #INCIDENCIA («Apple Podcasts ha retirado «Las claves de la IA»») y la cierra solo cuando Apple lo vuelve a mostrar.
-  Rojo solo si la comprobación misma falla. Run manual RUN en verde.
+  #5 («Apple Podcasts ha retirado «Las claves de la IA»») y la cierra solo cuando Apple lo vuelve a mostrar.
+  Rojo solo si la comprobación misma falla. Runs manuales 48393279466 (abre la #5) y 48393348808 (no la duplica), los dos en verde.
 - Decisiones tomadas:
   - Incidencia en lugar de rojo diario: un aviso que se repite cada día en un buzón sin leer es ruido; la incidencia
     manda un correo al desaparecer y otro al volver, y guarda el estado entre ejecuciones sin ficheros ni caché.
