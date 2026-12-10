@@ -1,6 +1,12 @@
-# Mira cada día si Apple Podcasts sigue mostrando «Las claves de la IA» (id 6820597566). Apple lo retiró dos veces
-# (8 y 10-11 oct 2026) con «trouble downloading the artwork, metadata, or episodes»; si vuelve a pasar, este flujo
-# se pone en rojo y GitHub avisa por correo. Arreglo: Podcasts Connect › Refresh y, si sigue retirado, Publish.
+# Mira cada día si Apple Podcasts sigue mostrando «Las claves de la IA» (id 6820597566).
+#
+# Por qué una incidencia y no un run en rojo: hasta el 9 dic 2026 este flujo se ponía en rojo cada día que Apple no lo
+# mostraba. Del 13 oct al 9 dic mandó 58 correos «Run failed» a un buzón que nadie leía y el pódcast siguió retirado.
+# Ahora, al desaparecer abre una incidencia (un solo correo) y la cierra sola cuando vuelve (otro correo). La
+# incidencia abierta guarda el estado entre ejecuciones, sin ficheros ni caché. El rojo queda solo para cuando la
+# comprobación misma falla (Apple no responde o devuelve algo que no es JSON).
+#
+# Arreglo cuando Apple lo retira: Podcasts Connect › «Las claves de la IA» › Refresh y, si sigue retirado, Publish.
 name: Vigilar Apple Podcasts
 
 on:
@@ -10,17 +16,49 @@ on:
 
 permissions:
   contents: read
+  issues: write
 
 jobs:
   vigilar:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITULO: Apple Podcasts ha retirado «Las claves de la IA»
     steps:
       - name: ¿Sigue publicado en Apple?
         run: |
-          n=$(curl -s "https://itunes.apple.com/lookup?id=6820597566&country=es" | python3 -c "import json,sys; print(json.load(sys.stdin).get('resultCount', 0))")
+          set -euo pipefail
+          n=$(curl -sf --retry 3 --retry-delay 20 "https://itunes.apple.com/lookup?id=6820597566&country=es" \
+            | python3 -c "import json,sys; print(json.load(sys.stdin)['resultCount'])")
           echo "Resultados en Apple: $n"
+          abierta=$(gh issue list --state open --limit 100 --json number,title \
+            --jq '.[] | select(.title == env.TITULO) | .number' | head -n1)
+          fecha=$(date -u +%Y-%m-%d)
+
           if [ "$n" = "0" ]; then
-            echo "::error::Apple Podcasts no muestra «Las claves de la IA». Entra en Podcasts Connect: Refresh y, si sigue retirado, Publish."
-            exit 1
+            if [ -z "$abierta" ]; then
+              cuerpo=$(cat <<'EOF'
+          **Qué se ha visto.** El lookup de iTunes (`https://itunes.apple.com/lookup?id=6820597566&country=es`) devuelve 0 resultados y la página del pódcast en Apple (`https://podcasts.apple.com/es/podcast/id6820597566`) da 404: Apple Podcasts ha dejado de mostrar «Las claves de la IA».
+
+          **Arreglo.** Entrar en Podcasts Connect (podcastsconnect.apple.com) con la cuenta de Apple del canal › «Las claves de la IA» › **Refresh** y, si sigue retirado, **Publish**. El id no cambia al volver a publicar, así que los enlaces de la web siguen valiendo.
+
+          **Se cierra sola.** El flujo «Vigilar Apple Podcasts» mira cada día; cuando Apple lo vuelva a mostrar, cierra esta incidencia con un comentario.
+
+          **Causa típica.** El feed apuntó a un audio que ya no existe. No borrar nunca una Release cuyo MP3 haya salido en un feed: para quitar un episodio, usar `scripts/retirar.py`.
+          EOF
+              )
+              url=$(gh issue create --title "$TITULO" --body "$cuerpo")
+              echo "::warning::Apple Podcasts no muestra «Las claves de la IA» ($fecha). Abierta la incidencia $url"
+            else
+              echo "::warning::Apple Podcasts sigue sin mostrar «Las claves de la IA» ($fecha): incidencia #$abierta abierta."
+            fi
+          else
+            if [ -n "$abierta" ]; then
+              gh issue close "$abierta" --comment "Vuelve a aparecer en Apple Podcasts ($fecha). Cerrada sola."
+              echo "Vuelve a aparecer en Apple: cerrada la incidencia #$abierta."
+            else
+              echo "Publicado en Apple, sin incidencias abiertas."
+            fi
           fi
