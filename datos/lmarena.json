@@ -5,524 +5,522 @@
    "nombre": "Text Arena · Overall",
    "subconjunto": "text_style_control",
    "categoria": "overall",
-   "fecha": "2026-12-18",
-   "anterior": "2026-12-15",
+   "fecha": "2026-12-20",
+   "anterior": "2026-12-18",
    "filas": [
     {
      "rank": 1,
      "model_name": "GPT-6.3 Astra (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1549.6386,
-     "rating_lower": 1538.5848,
-     "rating_upper": 1560.6924,
-     "vote_count": 4143.0
+     "rating": 1551.5405,
+     "rating_lower": 1541.3528,
+     "rating_upper": 1561.7282,
+     "vote_count": 5008.0
     },
     {
      "rank": 2,
      "model_name": "Gemini 4 Carbon (High)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1527.0121,
-     "rating_lower": 1520.4013,
-     "rating_upper": 1533.6228,
-     "vote_count": 12069.0
+     "rating": 1528.3066,
+     "rating_lower": 1521.8334,
+     "rating_upper": 1534.7797,
+     "vote_count": 12857.0
     },
     {
      "rank": 3,
      "model_name": "Gemini 4 Argon (High)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1522.6635,
-     "rating_lower": 1518.1157,
-     "rating_upper": 1527.2113,
-     "vote_count": 44564.0
+     "rating": 1523.0231,
+     "rating_lower": 1518.4737,
+     "rating_upper": 1527.5724,
+     "vote_count": 44426.0
     },
     {
      "rank": 4,
      "model_name": "Gemini 4 Neon (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1513.53,
-     "rating_lower": 1507.1726,
-     "rating_upper": 1519.8874,
-     "vote_count": 13829.0
+     "rating": 1514.0289,
+     "rating_lower": 1507.7339,
+     "rating_upper": 1520.3238,
+     "vote_count": 14782.0
     },
     {
      "rank": 5,
      "model_name": "Muse Wonder (Max)",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1513.1599,
-     "rating_lower": 1507.9673,
-     "rating_upper": 1518.3525,
-     "vote_count": 24740.0
+     "rating": 1513.8151,
+     "rating_lower": 1508.6354,
+     "rating_upper": 1518.9949,
+     "vote_count": 25614.0
     },
     {
      "rank": 6,
      "model_name": "Claude Fable 5.2 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1506.5509,
-     "rating_lower": 1499.5179,
-     "rating_upper": 1513.5839,
-     "vote_count": 10305.0
+     "rating": 1505.9223,
+     "rating_lower": 1498.9046,
+     "rating_upper": 1512.9399,
+     "vote_count": 10635.0
     },
     {
      "rank": 7,
      "model_name": "Claude Fable 5 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1503.9085,
-     "rating_lower": 1499.7275,
-     "rating_upper": 1508.0895,
-     "vote_count": 45001.0
+     "rating": 1504.1048,
+     "rating_lower": 1499.9244,
+     "rating_upper": 1508.2853,
+     "vote_count": 44974.0
     },
     {
      "rank": 8,
      "model_name": "Claude Opus 5.5 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1503.7163,
-     "rating_lower": 1498.4757,
-     "rating_upper": 1508.9569,
-     "vote_count": 24236.0
+     "rating": 1503.3763,
+     "rating_lower": 1498.1452,
+     "rating_upper": 1508.6075,
+     "vote_count": 24612.0
     },
     {
      "rank": 9,
      "model_name": "Claude Opus 4.6 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1502.9009,
-     "rating_lower": 1499.6428,
-     "rating_upper": 1506.1591,
-     "vote_count": 83742.0
+     "rating": 1502.7398,
+     "rating_lower": 1499.4811,
+     "rating_upper": 1505.9984,
+     "vote_count": 83673.0
     },
     {
      "rank": 10,
-     "model_name": "Claude Opus 4.7 (High)",
-     "organization": "anthropic",
-     "license": "Proprietary",
-     "rating": 1501.2689,
-     "rating_lower": 1497.4962,
-     "rating_upper": 1505.0416,
-     "vote_count": 63760.0
-    },
-    {
-     "rank": 11,
      "model_name": "Claude Fable 5.1 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1500.9467,
-     "rating_lower": 1495.9493,
-     "rating_upper": 1505.9441,
-     "vote_count": 27156.0
+     "rating": 1501.3362,
+     "rating_lower": 1496.3448,
+     "rating_upper": 1506.3275,
+     "vote_count": 27422.0
+    },
+    {
+     "rank": 11,
+     "model_name": "Claude Opus 4.7 (High)",
+     "organization": "anthropic",
+     "license": "Proprietary",
+     "rating": 1501.3216,
+     "rating_lower": 1497.5475,
+     "rating_upper": 1505.0957,
+     "vote_count": 63708.0
     },
     {
      "rank": 12,
      "model_name": "Muse Spark 1.3 (Max)",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1497.4197,
-     "rating_lower": 1492.9003,
-     "rating_upper": 1501.9391,
-     "vote_count": 38714.0
+     "rating": 1497.7611,
+     "rating_lower": 1493.2653,
+     "rating_upper": 1502.2569,
+     "vote_count": 39576.0
     },
     {
      "rank": 13,
-     "model_name": "Claude Opus 4.6",
-     "organization": "anthropic",
-     "license": "Proprietary",
-     "rating": 1496.3762,
-     "rating_lower": 1493.1912,
-     "rating_upper": 1499.5613,
-     "vote_count": 88547.0
-    },
-    {
-     "rank": 14,
      "model_name": "Gemini 3.8 Flash (High)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1496.0473,
-     "rating_lower": 1492.3586,
-     "rating_upper": 1499.7361,
-     "vote_count": 108650.0
+     "rating": 1497.0178,
+     "rating_lower": 1493.414,
+     "rating_upper": 1500.6216,
+     "vote_count": 116289.0
     },
     {
-     "rank": 15,
+     "rank": 14,
      "model_name": "Gemini Helium (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1495.5096,
-     "rating_lower": 1485.957,
-     "rating_upper": 1505.0622,
-     "vote_count": 5582.0
+     "rating": 1496.6077,
+     "rating_lower": 1487.0787,
+     "rating_upper": 1506.1367,
+     "vote_count": 5576.0
+    },
+    {
+     "rank": 15,
+     "model_name": "Claude Opus 4.6",
+     "organization": "anthropic",
+     "license": "Proprietary",
+     "rating": 1496.2848,
+     "rating_lower": 1493.0988,
+     "rating_upper": 1499.4708,
+     "vote_count": 88456.0
     },
     {
      "rank": 16,
      "model_name": "Gemini 4 Hydrogen (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1494.4885,
-     "rating_lower": 1488.1519,
-     "rating_upper": 1500.8252,
-     "vote_count": 12936.0
+     "rating": 1495.1085,
+     "rating_lower": 1488.81,
+     "rating_upper": 1501.4069,
+     "vote_count": 13898.0
     },
     {
      "rank": 17,
      "model_name": "Claude Opus 4.7",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1494.0036,
-     "rating_lower": 1490.2256,
-     "rating_upper": 1497.7817,
-     "vote_count": 64820.0
+     "rating": 1494.1061,
+     "rating_lower": 1490.327,
+     "rating_upper": 1497.8853,
+     "vote_count": 64721.0
     },
     {
      "rank": 18,
      "model_name": "Muse Spark 1.2 (xHigh)",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1493.9214,
-     "rating_lower": 1488.8515,
-     "rating_upper": 1498.9914,
-     "vote_count": 24527.0
+     "rating": 1493.4266,
+     "rating_lower": 1488.363,
+     "rating_upper": 1498.4901,
+     "vote_count": 24922.0
     },
     {
      "rank": 19,
      "model_name": "Muse Spark 1.1",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1491.4647,
-     "rating_lower": 1487.2881,
-     "rating_upper": 1495.6413,
-     "vote_count": 45060.0
+     "rating": 1491.4827,
+     "rating_lower": 1487.309,
+     "rating_upper": 1495.6565,
+     "vote_count": 45039.0
     },
     {
      "rank": 20,
      "model_name": "Gemini 3.7 Flash (High)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1490.1788,
-     "rating_lower": 1485.4798,
-     "rating_upper": 1494.8778,
-     "vote_count": 32829.0
+     "rating": 1490.2659,
+     "rating_lower": 1485.5677,
+     "rating_upper": 1494.9641,
+     "vote_count": 32798.0
     },
     {
      "rank": 21,
-     "model_name": "Muse Spark",
-     "organization": "meta",
-     "license": "Proprietary",
-     "rating": 1489.9529,
-     "rating_lower": 1484.1841,
-     "rating_upper": 1495.7216,
-     "vote_count": 13921.0
-    },
-    {
-     "rank": 22,
      "model_name": "Claude Opus 5 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1489.6055,
-     "rating_lower": 1485.9752,
-     "rating_upper": 1493.2357,
-     "vote_count": 72828.0
+     "rating": 1489.6871,
+     "rating_lower": 1486.058,
+     "rating_upper": 1493.3163,
+     "vote_count": 72762.0
+    },
+    {
+     "rank": 22,
+     "model_name": "Muse Spark",
+     "organization": "meta",
+     "license": "Proprietary",
+     "rating": 1489.6797,
+     "rating_lower": 1483.9079,
+     "rating_upper": 1495.4515,
+     "vote_count": 13914.0
     },
     {
      "rank": 23,
      "model_name": "Claude Opus 5 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "rating": 1488.6885,
-     "rating_lower": 1483.9631,
-     "rating_upper": 1493.4139,
-     "vote_count": 35311.0
+     "rating": 1488.6483,
+     "rating_lower": 1483.9212,
+     "rating_upper": 1493.3754,
+     "vote_count": 35301.0
     },
     {
      "rank": 24,
      "model_name": "Kimi K3 (Max)",
      "organization": "moonshot",
      "license": "Kimi K3 license",
-     "rating": 1488.0005,
-     "rating_lower": 1484.0199,
-     "rating_upper": 1491.981,
-     "vote_count": 51763.0
+     "rating": 1487.4566,
+     "rating_lower": 1483.4857,
+     "rating_upper": 1491.4274,
+     "vote_count": 52544.0
     },
     {
      "rank": 25,
      "model_name": "Gemini 3.1 Pro Preview",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1486.9522,
-     "rating_lower": 1484.0282,
-     "rating_upper": 1489.8763,
-     "vote_count": 131202.0
+     "rating": 1487.0494,
+     "rating_lower": 1484.1246,
+     "rating_upper": 1489.9742,
+     "vote_count": 131109.0
     }
    ],
-   "cambios": [
-    "entra un modelo nuevo, Gemini Helium (xHigh) (google), en el puesto 15, entre Gemini 3.8 Flash (High) y Gemini 4 Hydrogen (xHigh); primero: GPT-6.3 Astra (Max)"
-   ]
+   "cambios": []
   },
   {
    "nombre": "Agent Arena · Overall",
    "subconjunto": "agent",
    "categoria": "overall",
-   "fecha": "2026-12-18",
-   "anterior": "2026-12-17",
+   "fecha": "2026-12-21",
+   "anterior": "2026-12-18",
    "filas": [
     {
      "rank": 1,
      "model_name": "Claude Fable 5.2 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.3463,
-     "score_ci_lower": 0.3233,
-     "score_ci_upper": 0.3693,
-     "session_count": 15564.0
+     "score": 0.3496,
+     "score_ci_lower": 0.3261,
+     "score_ci_upper": 0.373,
+     "session_count": 15565.0
     },
     {
      "rank": 2,
      "model_name": "GPT-6.3 Astra (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.2937,
-     "score_ci_lower": 0.2683,
-     "score_ci_upper": 0.3191,
-     "session_count": 9309.0
+     "score": 0.2966,
+     "score_ci_lower": 0.2711,
+     "score_ci_upper": 0.3221,
+     "session_count": 9277.0
     },
     {
      "rank": 3,
      "model_name": "Claude Opus 5.5 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.2755,
-     "score_ci_lower": 0.249,
-     "score_ci_upper": 0.302,
-     "session_count": 11163.0
+     "score": 0.2894,
+     "score_ci_lower": 0.2615,
+     "score_ci_upper": 0.3173,
+     "session_count": 11177.0
     },
     {
      "rank": 4,
      "model_name": "Gemini 4 Neon (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.24,
-     "score_ci_lower": 0.2238,
-     "score_ci_upper": 0.2563,
-     "session_count": 15775.0
+     "score": 0.2385,
+     "score_ci_lower": 0.222,
+     "score_ci_upper": 0.255,
+     "session_count": 15791.0
     },
     {
      "rank": 5,
      "model_name": "Gemini 4 Carbon (High)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.2122,
-     "score_ci_lower": 0.2044,
-     "score_ci_upper": 0.22,
-     "session_count": 65446.0
+     "score": 0.2158,
+     "score_ci_lower": 0.208,
+     "score_ci_upper": 0.2237,
+     "session_count": 65305.0
     },
     {
      "rank": 6,
      "model_name": "GPT-6.3 Astra (Medium)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.2114,
-     "score_ci_lower": 0.1869,
-     "score_ci_upper": 0.2359,
-     "session_count": 5874.0
+     "score": 0.2135,
+     "score_ci_lower": 0.189,
+     "score_ci_upper": 0.2379,
+     "session_count": 5908.0
     },
     {
      "rank": 7,
      "model_name": "Claude Sonnet 5.5 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.1865,
-     "score_ci_lower": 0.1478,
-     "score_ci_upper": 0.2252,
-     "session_count": 6902.0
+     "score": 0.1949,
+     "score_ci_lower": 0.155,
+     "score_ci_upper": 0.2348,
+     "session_count": 6938.0
     },
     {
      "rank": 8,
      "model_name": "Claude Opus 5.5 (High)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.184,
-     "score_ci_lower": 0.1692,
-     "score_ci_upper": 0.1987,
-     "session_count": 22418.0
+     "score": 0.1892,
+     "score_ci_lower": 0.1739,
+     "score_ci_upper": 0.2044,
+     "session_count": 22419.0
     },
     {
      "rank": 9,
      "model_name": "Gemini Helium (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.1828,
-     "score_ci_lower": 0.1603,
-     "score_ci_upper": 0.2052,
-     "session_count": 8115.0
+     "score": 0.1834,
+     "score_ci_lower": 0.1609,
+     "score_ci_upper": 0.2059,
+     "session_count": 8079.0
     },
     {
      "rank": 10,
      "model_name": "Gemini 4 Hydrogen (xHigh)",
      "organization": "google",
      "license": "Proprietary",
-     "score": 0.163,
-     "score_ci_lower": 0.1482,
-     "score_ci_upper": 0.1778,
-     "session_count": 18162.0
+     "score": 0.1666,
+     "score_ci_lower": 0.1517,
+     "score_ci_upper": 0.1815,
+     "session_count": 18113.0
     },
     {
      "rank": 11,
      "model_name": "GPT-6 Astra (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1583,
-     "score_ci_lower": 0.1305,
-     "score_ci_upper": 0.1861,
-     "session_count": 12600.0
+     "score": 0.1584,
+     "score_ci_lower": 0.1299,
+     "score_ci_upper": 0.1868,
+     "session_count": 12614.0
     },
     {
      "rank": 12,
      "model_name": "Claude Fable 5.1 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.1574,
-     "score_ci_lower": 0.1285,
-     "score_ci_upper": 0.1863,
-     "session_count": 12155.0
+     "score": 0.1565,
+     "score_ci_lower": 0.1275,
+     "score_ci_upper": 0.1855,
+     "session_count": 12181.0
     },
     {
      "rank": 13,
      "model_name": "GPT-6.2 Astra (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1446,
-     "score_ci_lower": 0.1272,
-     "score_ci_upper": 0.1621,
-     "session_count": 13162.0
+     "score": 0.1494,
+     "score_ci_lower": 0.1318,
+     "score_ci_upper": 0.1671,
+     "session_count": 13175.0
     },
     {
      "rank": 14,
-     "model_name": "GPT-6.1 Terra (Max)",
-     "organization": "openai",
+     "model_name": "Kimi K3.2 Flash (Max)",
+     "organization": "moonshot",
      "license": "Proprietary",
-     "score": 0.1321,
-     "score_ci_lower": 0.1214,
-     "score_ci_upper": 0.1428,
-     "session_count": 34872.0
+     "score": 0.146,
+     "score_ci_lower": 0.1048,
+     "score_ci_upper": 0.1873,
+     "session_count": 2634.0
     },
     {
      "rank": 15,
-     "model_name": "GPT-6.1 Sol (Max)",
+     "model_name": "GPT-6.1 Terra (Max)",
      "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1309,
-     "score_ci_lower": 0.1176,
-     "score_ci_upper": 0.1442,
-     "session_count": 29914.0
+     "score": 0.1375,
+     "score_ci_lower": 0.1267,
+     "score_ci_upper": 0.1484,
+     "session_count": 34873.0
     },
     {
      "rank": 16,
-     "model_name": "Claude Sonnet 5.5 (High)",
-     "organization": "anthropic",
+     "model_name": "GPT-6.1 Sol (Max)",
+     "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1277,
-     "score_ci_lower": 0.0997,
-     "score_ci_upper": 0.1557,
-     "session_count": 9867.0
+     "score": 0.1368,
+     "score_ci_lower": 0.1232,
+     "score_ci_upper": 0.1503,
+     "session_count": 29921.0
     },
     {
      "rank": 17,
-     "model_name": "Gemini 4 Argon (High)",
-     "organization": "google",
+     "model_name": "Claude Sonnet 5.5 (High)",
+     "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.1257,
-     "score_ci_lower": 0.115,
-     "score_ci_upper": 0.1364,
-     "session_count": 43873.0
+     "score": 0.1312,
+     "score_ci_lower": 0.1036,
+     "score_ci_upper": 0.1587,
+     "session_count": 9913.0
     },
     {
      "rank": 18,
-     "model_name": "GPT-6.2 Sol (Max)",
-     "organization": "openai",
+     "model_name": "Gemini 4 Argon (High)",
+     "organization": "google",
      "license": "Proprietary",
-     "score": 0.1178,
-     "score_ci_lower": 0.0992,
-     "score_ci_upper": 0.1363,
-     "session_count": 11949.0
+     "score": 0.1306,
+     "score_ci_lower": 0.1197,
+     "score_ci_upper": 0.1416,
+     "session_count": 43808.0
     },
     {
      "rank": 19,
-     "model_name": "MiniMax-M4",
-     "organization": "minimax",
+     "model_name": "GPT-6.2 Sol (Max)",
+     "organization": "openai",
      "license": "Proprietary",
-     "score": 0.1095,
-     "score_ci_lower": 0.0929,
-     "score_ci_upper": 0.1261,
-     "session_count": 21478.0
+     "score": 0.1218,
+     "score_ci_lower": 0.103,
+     "score_ci_upper": 0.1406,
+     "session_count": 11994.0
     },
     {
      "rank": 20,
-     "model_name": "GPT-6.1 Sol (Medium)",
-     "organization": "openai",
+     "model_name": "MiniMax-M4",
+     "organization": "minimax",
      "license": "Proprietary",
-     "score": 0.1028,
-     "score_ci_lower": 0.0912,
-     "score_ci_upper": 0.1144,
-     "session_count": 29493.0
+     "score": 0.1156,
+     "score_ci_lower": 0.0989,
+     "score_ci_upper": 0.1322,
+     "session_count": 21506.0
     },
     {
      "rank": 21,
-     "model_name": "Claude Opus 5 (Max)",
-     "organization": "anthropic",
+     "model_name": "GPT-6.1 Sol (Medium)",
+     "organization": "openai",
      "license": "Proprietary",
-     "score": 0.0986,
-     "score_ci_lower": 0.0759,
-     "score_ci_upper": 0.1213,
-     "session_count": 19853.0
+     "score": 0.1053,
+     "score_ci_lower": 0.0937,
+     "score_ci_upper": 0.1169,
+     "session_count": 29585.0
     },
     {
      "rank": 22,
-     "model_name": "Claude Fable 5 (High)",
+     "model_name": "Claude Opus 5 (Max)",
      "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.081,
-     "score_ci_lower": 0.063,
-     "score_ci_upper": 0.099,
-     "session_count": 32071.0
+     "score": 0.0979,
+     "score_ci_lower": 0.0748,
+     "score_ci_upper": 0.121,
+     "session_count": 19873.0
     },
     {
      "rank": 23,
-     "model_name": "GPT-6 Sol (Max)",
-     "organization": "openai",
+     "model_name": "Claude Fable 5 (High)",
+     "organization": "anthropic",
      "license": "Proprietary",
-     "score": 0.0766,
-     "score_ci_lower": 0.0543,
-     "score_ci_upper": 0.0989,
-     "session_count": 11900.0
+     "score": 0.0822,
+     "score_ci_lower": 0.0636,
+     "score_ci_upper": 0.1009,
+     "session_count": 32047.0
     },
     {
      "rank": 24,
-     "model_name": "Qwen4-Max (xHigh)",
-     "organization": "alibaba",
+     "model_name": "GPT-6 Sol (Max)",
+     "organization": "openai",
      "license": "Proprietary",
-     "score": 0.0639,
-     "score_ci_lower": 0.049,
-     "score_ci_upper": 0.0788,
-     "session_count": 16377.0
+     "score": 0.0789,
+     "score_ci_lower": 0.0565,
+     "score_ci_upper": 0.1013,
+     "session_count": 11912.0
     },
     {
      "rank": 25,
-     "model_name": "GPT-6.1 Terra (Medium)",
-     "organization": "openai",
+     "model_name": "Qwen4-Max (xHigh)",
+     "organization": "alibaba",
      "license": "Proprietary",
-     "score": 0.0621,
-     "score_ci_lower": 0.0567,
-     "score_ci_upper": 0.0675,
-     "session_count": 102912.0
+     "score": 0.0677,
+     "score_ci_lower": 0.0527,
+     "score_ci_upper": 0.0826,
+     "session_count": 16351.0
     }
    ],
    "cambios": [
-    "entra un modelo nuevo, Gemini Helium (xHigh) (google), en el puesto 9, entre Claude Opus 5.5 (High) y Gemini 4 Hydrogen (xHigh); primero: Claude Fable 5.2 (Max)"
+    "entra un modelo nuevo, Kimi K3.2 Flash (Max) (moonshot), en el puesto 14, entre GPT-6.2 Astra (Max) y GPT-6.1 Terra (Max); primero: Claude Fable 5.2 (Max)"
    ]
   },
   {
@@ -1049,37 +1047,37 @@
    "nombre": "Text-to-Video · Overall",
    "subconjunto": "text_to_video",
    "categoria": "overall",
-   "fecha": "2026-12-16",
-   "anterior": "2026-11-30",
+   "fecha": "2026-12-21",
+   "anterior": "2026-12-16",
    "filas": [
     {
      "rank": 1,
      "model_name": "Muse Video 2",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1594.8221,
-     "rating_lower": 1563.0449,
-     "rating_upper": 1626.5993,
-     "vote_count": 1285
+     "rating": 1611.7282,
+     "rating_lower": 1588.3825,
+     "rating_upper": 1635.0738,
+     "vote_count": 2524
     },
     {
      "rank": 2,
      "model_name": "Gemini Omni 1.2 Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1539.422,
-     "rating_lower": 1530.4859,
-     "rating_upper": 1548.358,
-     "vote_count": 57301
+     "rating": 1539.0494,
+     "rating_lower": 1530.3274,
+     "rating_upper": 1547.7715,
+     "vote_count": 63147
     },
     {
      "rank": 3,
      "model_name": "Gemini Omni 1.1 Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1513.2829,
-     "rating_lower": 1497.9379,
-     "rating_upper": 1528.6278,
+     "rating": 1513.1579,
+     "rating_lower": 1497.8297,
+     "rating_upper": 1528.4862,
      "vote_count": 1787
     },
     {
@@ -1087,29 +1085,29 @@
      "model_name": "Gemini Omni Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1511.3389,
-     "rating_lower": 1503.2751,
-     "rating_upper": 1519.4028,
-     "vote_count": 66087
+     "rating": 1511.1197,
+     "rating_lower": 1503.0697,
+     "rating_upper": 1519.1698,
+     "vote_count": 66699
     },
     {
      "rank": 5,
      "model_name": "kling-4.0-20261103",
      "organization": "kling",
      "license": "Proprietary",
-     "rating": 1507.181,
-     "rating_lower": 1490.7422,
-     "rating_upper": 1523.6198,
-     "vote_count": 1353
+     "rating": 1506.5598,
+     "rating_lower": 1490.1242,
+     "rating_upper": 1522.9953,
+     "vote_count": 1350
     },
     {
      "rank": 6,
      "model_name": "Grok Imagine Video 1.5",
      "organization": "xai",
      "license": "Proprietary",
-     "rating": 1487.5276,
-     "rating_lower": 1469.065,
-     "rating_upper": 1505.9903,
+     "rating": 1487.3527,
+     "rating_lower": 1468.8889,
+     "rating_upper": 1505.8165,
      "vote_count": 1249
     },
     {
@@ -1117,59 +1115,59 @@
      "model_name": "Dreamina Seedance 2.5 (720p)",
      "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1485.7365,
-     "rating_lower": 1477.3946,
-     "rating_upper": 1494.0784,
-     "vote_count": 43039
+     "rating": 1486.7731,
+     "rating_lower": 1478.4094,
+     "rating_upper": 1495.1368,
+     "vote_count": 43592
     },
     {
      "rank": 8,
      "model_name": "Dreamina Seedance 2.0 (720p)",
      "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1479.6129,
-     "rating_lower": 1472.2896,
-     "rating_upper": 1486.9362,
-     "vote_count": 85381
+     "rating": 1479.362,
+     "rating_lower": 1472.068,
+     "rating_upper": 1486.656,
+     "vote_count": 85333
     },
     {
      "rank": 9,
      "model_name": "Wan 3.0",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1476.3283,
-     "rating_lower": 1464.7737,
-     "rating_upper": 1487.8828,
-     "vote_count": 3055
+     "rating": 1475.8434,
+     "rating_lower": 1464.3021,
+     "rating_upper": 1487.3848,
+     "vote_count": 3053
     },
     {
      "rank": 10,
-     "model_name": "SkyReels V4",
-     "organization": "skyreel",
-     "license": "Proprietary",
-     "rating": 1457.7091,
-     "rating_lower": 1439.3683,
-     "rating_upper": 1476.0498,
-     "vote_count": 1057
-    },
-    {
-     "rank": 11,
      "model_name": "FLUX 3 Video",
      "organization": "bfl",
      "license": "Proprietary",
-     "rating": 1457.2667,
-     "rating_lower": 1448.6391,
-     "rating_upper": 1465.8942,
-     "vote_count": 45018
+     "rating": 1458.3682,
+     "rating_lower": 1450.4787,
+     "rating_upper": 1466.2577,
+     "vote_count": 47317
+    },
+    {
+     "rank": 11,
+     "model_name": "SkyReels V4",
+     "organization": "skyreel",
+     "license": "Proprietary",
+     "rating": 1457.3126,
+     "rating_lower": 1439.0085,
+     "rating_upper": 1475.6166,
+     "vote_count": 1057
     },
     {
      "rank": 12,
      "model_name": "Muse Video",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1457.1468,
-     "rating_lower": 1442.4637,
-     "rating_upper": 1471.8299,
+     "rating": 1457.1568,
+     "rating_lower": 1442.4861,
+     "rating_upper": 1471.8274,
      "vote_count": 2221
     },
     {
@@ -1177,397 +1175,393 @@
      "model_name": "MiniMax H3",
      "organization": "minimax",
      "license": "minimax-h3-community-license-agreement",
-     "rating": 1455.0198,
-     "rating_lower": 1447.1572,
-     "rating_upper": 1462.8824,
-     "vote_count": 46991
+     "rating": 1453.3451,
+     "rating_lower": 1445.6586,
+     "rating_upper": 1461.0317,
+     "vote_count": 49191
     },
     {
      "rank": 14,
      "model_name": "HappyHorse 1.0",
      "organization": "aorizon",
      "license": "Proprietary",
-     "rating": 1429.2804,
-     "rating_lower": 1416.7152,
-     "rating_upper": 1441.8457,
-     "vote_count": 22879
+     "rating": 1429.308,
+     "rating_lower": 1416.7571,
+     "rating_upper": 1441.8589,
+     "vote_count": 22875
     },
     {
      "rank": 15,
      "model_name": "Sora 2 Pro",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1367.7444,
-     "rating_lower": 1361.1089,
-     "rating_upper": 1374.3798,
-     "vote_count": 55860
+     "rating": 1367.4916,
+     "rating_lower": 1360.8696,
+     "rating_upper": 1374.1135,
+     "vote_count": 55843
     },
     {
      "rank": 16,
      "model_name": "Veo 3.1 (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1363.8774,
-     "rating_lower": 1349.4196,
-     "rating_upper": 1378.3353,
-     "vote_count": 13772
+     "rating": 1363.7694,
+     "rating_lower": 1349.3052,
+     "rating_upper": 1378.2336,
+     "vote_count": 13768
     },
     {
      "rank": 17,
      "model_name": "Veo 3.1 (Audio, 1080p)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1362.4234,
-     "rating_lower": 1352.2016,
-     "rating_upper": 1372.6453,
-     "vote_count": 25606
+     "rating": 1362.3903,
+     "rating_lower": 1352.1846,
+     "rating_upper": 1372.596,
+     "vote_count": 25601
     },
     {
      "rank": 18,
      "model_name": "Veo 3.1 Fast (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1361.2748,
-     "rating_lower": 1350.8049,
-     "rating_upper": 1371.7447,
-     "vote_count": 40209
+     "rating": 1361.1641,
+     "rating_lower": 1350.7043,
+     "rating_upper": 1371.6238,
+     "vote_count": 40200
     },
     {
      "rank": 19,
      "model_name": "Veo 3.1 Fast (Audio, 1080p)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1359.5448,
-     "rating_lower": 1349.6979,
-     "rating_upper": 1369.3916,
-     "vote_count": 26448
+     "rating": 1359.5551,
+     "rating_lower": 1349.7245,
+     "rating_upper": 1369.3858,
+     "vote_count": 26447
     },
     {
      "rank": 20,
      "model_name": "Veo 3 Fast (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1347.886,
-     "rating_lower": 1336.5194,
-     "rating_upper": 1359.2526,
-     "vote_count": 25269
+     "rating": 1347.6729,
+     "rating_lower": 1336.2891,
+     "rating_upper": 1359.0567,
+     "vote_count": 25268
     },
     {
      "rank": 21,
-     "model_name": "Grok Imagine Video (720p)",
-     "organization": "xai",
-     "license": "Proprietary",
-     "rating": 1342.8583,
-     "rating_lower": 1336.6058,
-     "rating_upper": 1349.1109,
-     "vote_count": 211160
-    },
-    {
-     "rank": 22,
      "model_name": "Sora 2",
      "organization": "openai",
      "license": "Proprietary",
-     "rating": 1342.5122,
-     "rating_lower": 1336.4461,
-     "rating_upper": 1348.5782,
-     "vote_count": 73873
+     "rating": 1342.4753,
+     "rating_lower": 1336.4221,
+     "rating_upper": 1348.5284,
+     "vote_count": 73845
+    },
+    {
+     "rank": 22,
+     "model_name": "Grok Imagine Video (720p)",
+     "organization": "xai",
+     "license": "Proprietary",
+     "rating": 1340.2214,
+     "rating_lower": 1334.4481,
+     "rating_upper": 1345.9948,
+     "vote_count": 220886
     },
     {
      "rank": 23,
      "model_name": "Veo 3 (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1340.5873,
-     "rating_lower": 1327.8985,
-     "rating_upper": 1353.2762,
-     "vote_count": 19027
+     "rating": 1339.0707,
+     "rating_lower": 1326.2878,
+     "rating_upper": 1351.8537,
+     "vote_count": 19023
     },
     {
      "rank": 24,
      "model_name": "Wan 2.7",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1338.0625,
-     "rating_lower": 1331.1703,
-     "rating_upper": 1344.9547,
-     "vote_count": 68140
+     "rating": 1338.2547,
+     "rating_lower": 1331.6469,
+     "rating_upper": 1344.8625,
+     "vote_count": 70611
     },
     {
      "rank": 25,
      "model_name": "Wan 2.6",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1325.0625,
-     "rating_lower": 1318.2527,
-     "rating_upper": 1331.8723,
-     "vote_count": 83542
+     "rating": 1324.9555,
+     "rating_lower": 1318.1816,
+     "rating_upper": 1331.7295,
+     "vote_count": 83506
     }
    ],
-   "cambios": [
-    "entra un modelo nuevo, Muse Video 2 (meta), en el puesto 1, justo encima de Gemini Omni 1.2 Flash; pasa a ser el primero"
-   ]
+   "cambios": []
   },
   {
    "nombre": "Image-to-Video · Overall",
    "subconjunto": "image_to_video",
    "categoria": "overall",
-   "fecha": "2026-12-16",
-   "anterior": "2026-11-30",
+   "fecha": "2026-12-21",
+   "anterior": "2026-12-16",
    "filas": [
     {
      "rank": 1,
      "model_name": "Muse Video 2",
      "organization": "meta",
      "license": "Proprietary",
-     "rating": 1580.3455,
-     "rating_lower": 1562.5487,
-     "rating_upper": 1598.1423,
-     "vote_count": 2245
+     "rating": 1583.7565,
+     "rating_lower": 1570.5144,
+     "rating_upper": 1596.9986,
+     "vote_count": 5746
     },
     {
      "rank": 2,
      "model_name": "Gemini Omni 1.2 Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1507.6588,
-     "rating_lower": 1498.6512,
-     "rating_upper": 1516.6663,
-     "vote_count": 129827
+     "rating": 1510.8222,
+     "rating_lower": 1502.4039,
+     "rating_upper": 1519.2405,
+     "vote_count": 144345
     },
     {
      "rank": 3,
-     "model_name": "kling-4.0-20261103",
-     "organization": "kling",
-     "license": "Proprietary",
-     "rating": 1496.5671,
-     "rating_lower": 1477.2585,
-     "rating_upper": 1515.8757,
-     "vote_count": 1376
-    },
-    {
-     "rank": 4,
      "model_name": "MiniMax H3",
      "organization": "minimax",
      "license": "minimax-h3-community-license-agreement",
-     "rating": 1493.3872,
-     "rating_lower": 1485.3349,
-     "rating_upper": 1501.4395,
-     "vote_count": 177479
+     "rating": 1498.2145,
+     "rating_lower": 1490.5856,
+     "rating_upper": 1505.8434,
+     "vote_count": 179080
+    },
+    {
+     "rank": 4,
+     "model_name": "kling-4.0-20261103",
+     "organization": "kling",
+     "license": "Proprietary",
+     "rating": 1497.759,
+     "rating_lower": 1478.4362,
+     "rating_upper": 1517.0817,
+     "vote_count": 1372
     },
     {
      "rank": 5,
      "model_name": "Dreamina Seedance 2.5 (720p)",
      "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1489.0518,
-     "rating_lower": 1478.2017,
-     "rating_upper": 1499.9018,
-     "vote_count": 61728
+     "rating": 1496.6549,
+     "rating_lower": 1486.6687,
+     "rating_upper": 1506.6411,
+     "vote_count": 62577
     },
     {
      "rank": 6,
      "model_name": "Gemini Omni 1.1 Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1488.3415,
-     "rating_lower": 1477.2878,
-     "rating_upper": 1499.3953,
-     "vote_count": 3713
+     "rating": 1488.936,
+     "rating_lower": 1477.8575,
+     "rating_upper": 1500.0144,
+     "vote_count": 3714
     },
     {
      "rank": 7,
      "model_name": "Wan 3.0",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1482.606,
-     "rating_lower": 1471.7822,
-     "rating_upper": 1493.4299,
-     "vote_count": 3434
+     "rating": 1483.6295,
+     "rating_lower": 1472.8,
+     "rating_upper": 1494.459,
+     "vote_count": 3430
     },
     {
      "rank": 8,
      "model_name": "Dreamina Seedance 2.0 (720p)",
      "organization": "bytedance",
      "license": "Proprietary",
-     "rating": 1482.3085,
-     "rating_lower": 1474.7179,
-     "rating_upper": 1489.899,
-     "vote_count": 163694
+     "rating": 1482.6338,
+     "rating_lower": 1475.0052,
+     "rating_upper": 1490.2623,
+     "vote_count": 163621
     },
     {
      "rank": 9,
      "model_name": "SkyReels V4",
      "organization": "skyreel",
      "license": "Proprietary",
-     "rating": 1477.4571,
-     "rating_lower": 1461.7156,
-     "rating_upper": 1493.1985,
-     "vote_count": 1539
+     "rating": 1478.3597,
+     "rating_lower": 1462.5912,
+     "rating_upper": 1494.1282,
+     "vote_count": 1533
     },
     {
      "rank": 10,
      "model_name": "Gemini Omni Flash",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1468.8664,
-     "rating_lower": 1461.5156,
-     "rating_upper": 1476.2172,
-     "vote_count": 176638
+     "rating": 1470.2605,
+     "rating_lower": 1463.386,
+     "rating_upper": 1477.135,
+     "vote_count": 178100
     },
     {
      "rank": 11,
      "model_name": "HiDream-O1-Video-1.0",
      "organization": "hidream",
      "license": "Proprietary",
-     "rating": 1456.174,
-     "rating_lower": 1447.0981,
-     "rating_upper": 1465.2498,
-     "vote_count": 29563
+     "rating": 1457.0539,
+     "rating_lower": 1447.9925,
+     "rating_upper": 1466.1153,
+     "vote_count": 29555
     },
     {
      "rank": 12,
-     "model_name": "Grok Imagine Video 1.5 (720p)",
-     "organization": "xai",
-     "license": "Proprietary",
-     "rating": 1455.2267,
-     "rating_lower": 1448.8225,
-     "rating_upper": 1461.6309,
-     "vote_count": 246979
-    },
-    {
-     "rank": 13,
      "model_name": "FLUX 3 Video (20260811)",
      "organization": "bfl",
      "license": "Proprietary",
-     "rating": 1454.4787,
-     "rating_lower": 1446.7889,
-     "rating_upper": 1462.1684,
-     "vote_count": 116975
+     "rating": 1456.5481,
+     "rating_lower": 1449.6972,
+     "rating_upper": 1463.399,
+     "vote_count": 123018
+    },
+    {
+     "rank": 13,
+     "model_name": "Grok Imagine Video 1.5 (720p)",
+     "organization": "xai",
+     "license": "Proprietary",
+     "rating": 1451.2228,
+     "rating_lower": 1445.1651,
+     "rating_upper": 1457.2804,
+     "vote_count": 248620
     },
     {
      "rank": 14,
      "model_name": "HappyHorse 1.0",
      "organization": "aorizon",
      "license": "Proprietary",
-     "rating": 1443.8958,
-     "rating_lower": 1433.6468,
-     "rating_upper": 1454.1448,
-     "vote_count": 73189
+     "rating": 1443.5467,
+     "rating_lower": 1433.3138,
+     "rating_upper": 1453.7796,
+     "vote_count": 73162
     },
     {
      "rank": 15,
      "model_name": "Wan 2.7",
      "organization": "alibaba",
      "license": "Proprietary",
-     "rating": 1429.0014,
-     "rating_lower": 1423.1223,
-     "rating_upper": 1434.8805,
-     "vote_count": 116590
+     "rating": 1429.7112,
+     "rating_lower": 1423.8531,
+     "rating_upper": 1435.5693,
+     "vote_count": 116528
     },
     {
      "rank": 16,
      "model_name": "Grok Imagine Video (720p)",
      "organization": "xai",
      "license": "Proprietary",
-     "rating": 1407.7119,
-     "rating_lower": 1402.7057,
-     "rating_upper": 1412.718,
-     "vote_count": 673885
+     "rating": 1406.4503,
+     "rating_lower": 1401.6046,
+     "rating_upper": 1411.2961,
+     "vote_count": 700451
     },
     {
      "rank": 17,
      "model_name": "Veo 3.1 (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1399.0727,
-     "rating_lower": 1388.5533,
-     "rating_upper": 1409.592,
-     "vote_count": 25236
+     "rating": 1398.9151,
+     "rating_lower": 1388.3975,
+     "rating_upper": 1409.4327,
+     "vote_count": 25235
     },
     {
      "rank": 18,
      "model_name": "Veo 3.1 (Audio, 1080p)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1388.8436,
-     "rating_lower": 1380.3408,
-     "rating_upper": 1397.3464,
-     "vote_count": 54667
+     "rating": 1388.5915,
+     "rating_lower": 1380.1034,
+     "rating_upper": 1397.0796,
+     "vote_count": 54649
     },
     {
      "rank": 19,
      "model_name": "Veo 3.1 Fast (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1386.3832,
-     "rating_lower": 1377.5217,
-     "rating_upper": 1395.2447,
-     "vote_count": 102442
+     "rating": 1386.2394,
+     "rating_lower": 1377.3846,
+     "rating_upper": 1395.0942,
+     "vote_count": 102424
     },
     {
      "rank": 20,
      "model_name": "Grok Imagine Video (480p)",
      "organization": "xai",
      "license": "Proprietary",
-     "rating": 1385.7501,
-     "rating_lower": 1377.394,
-     "rating_upper": 1394.1062,
-     "vote_count": 19792
+     "rating": 1385.6231,
+     "rating_lower": 1377.2736,
+     "rating_upper": 1393.9727,
+     "vote_count": 19789
     },
     {
      "rank": 21,
      "model_name": "Veo 3.1 Fast (Audio, 1080p)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1373.3837,
-     "rating_lower": 1364.0398,
-     "rating_upper": 1382.7275,
-     "vote_count": 55963
+     "rating": 1373.0216,
+     "rating_lower": 1363.6908,
+     "rating_upper": 1382.3524,
+     "vote_count": 55939
     },
     {
      "rank": 22,
      "model_name": "Vidu Q3 Pro",
      "organization": "shengshu",
      "license": "Proprietary",
-     "rating": 1363.2676,
-     "rating_lower": 1354.6932,
-     "rating_upper": 1371.842,
-     "vote_count": 38436
+     "rating": 1362.9077,
+     "rating_lower": 1354.3453,
+     "rating_upper": 1371.4701,
+     "vote_count": 38435
     },
     {
      "rank": 23,
      "model_name": "Kling 3.0 Pro",
      "organization": "kling",
      "license": "Proprietary",
-     "rating": 1353.2696,
-     "rating_lower": 1347.2908,
-     "rating_upper": 1359.2484,
-     "vote_count": 299203
+     "rating": 1352.0326,
+     "rating_lower": 1346.3725,
+     "rating_upper": 1357.6928,
+     "vote_count": 303324
     },
     {
      "rank": 24,
      "model_name": "Veo 3 (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1331.5838,
-     "rating_lower": 1320.1032,
-     "rating_upper": 1343.0645,
-     "vote_count": 32394
+     "rating": 1331.6006,
+     "rating_lower": 1320.1034,
+     "rating_upper": 1343.0978,
+     "vote_count": 32392
     },
     {
      "rank": 25,
      "model_name": "Veo 3 Fast (Audio)",
      "organization": "google",
      "license": "Proprietary",
-     "rating": 1327.6807,
-     "rating_lower": 1318.1284,
-     "rating_upper": 1337.233,
+     "rating": 1327.5673,
+     "rating_lower": 1318.0022,
+     "rating_upper": 1337.1324,
      "vote_count": 41228
     }
    ],
-   "cambios": [
-    "entra un modelo nuevo, Muse Video 2 (meta), en el puesto 1, justo encima de Gemini Omni 1.2 Flash; pasa a ser el primero"
-   ]
+   "cambios": []
   }
  ]
 }
